@@ -240,7 +240,7 @@ footer a{color:rgba(255,255,255,.75)}
       <h1>Om Jee Gupta</h1>
       <div class="role">Assistant Professor of Marketing</div>
       <div class="inst">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Ph.D., BHU (2021) &nbsp;·&nbsp; IIMA Alumni</div>
-      <div class="inst" style="margin-top:.2rem;opacity:.8">Chairperson, Centre for Teaching &amp; Learning (CTL)</div>
+      <div class="inst" style="margin-top:.2rem;opacity:.8">Chairperson, Centre for Learning and Teaching Advancement (CLTA)</div>
       <div class="hero-tags">
         <span class="hero-tag">Consumer Behaviour</span>
         <span class="hero-tag">Healthcare Marketing</span>
@@ -253,7 +253,7 @@ footer a{color:rgba(255,255,255,.75)}
         <a class="hero-link" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">&#128269; ResearchGate</a>
         <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">&#127891; Scholar</a>
         <a class="hero-link" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">&#128196; Scopus</a>
-        <a class="hero-link" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">&#127979; CTL</a>
+        <a class="hero-link" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">&#127979; CLTA</a>
         <a class="hero-link" href="https://www.youtube.com/@omjeegupta7" target="_blank">&#127910; YouTube</a>
       </div>
     </div>
@@ -296,7 +296,7 @@ footer a{color:rgba(255,255,255,.75)}
         <a href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">ResearchGate</a>
         <a href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">Google Scholar</a>
         <a href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">Scopus Author Profile</a>
-        <a href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">CTL — Centre for Teaching &amp; Learning</a>
+        <a href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">CLTA — Centre for Learning and Teaching Advancement</a>
         <a href="https://www.youtube.com/@omjeegupta7" target="_blank">YouTube Channel</a>
       </div>
     </div>
@@ -685,7 +685,7 @@ footer a{color:rgba(255,255,255,.75)}
         <a class="profile-btn" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank">ResearchGate</a>
         <a class="profile-btn" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank">Google Scholar</a>
         <a class="profile-btn" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank">Scopus</a>
-        <a class="profile-btn" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">CTL</a>
+        <a class="profile-btn" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank">CLTA</a>
         <a class="profile-btn" href="https://www.youtube.com/@omjeegupta7" target="_blank">▶ YouTube</a>
       </div>
     </section>
@@ -699,7 +699,6 @@ footer a{color:rgba(255,255,255,.75)}
 </footer>
 
 <script>
-  // Smooth active nav highlight on scroll
   const secs = document.querySelectorAll('section[id]');
   const links = document.querySelectorAll('.nav-links a');
   window.addEventListener('scroll',()=>{
@@ -711,7 +710,6 @@ footer a{color:rgba(255,255,255,.75)}
     });
   });
 
-  // Flip-in reveal as each section scrolls into view (slow-to-mid speed)
   const flipObserver = new IntersectionObserver((entries)=>{
     entries.forEach(entry=>{
       if(entry.isIntersecting){
@@ -721,7 +719,6 @@ footer a{color:rgba(255,255,255,.75)}
   },{threshold:0.01, rootMargin:'0px 0px -20px 0px'});
   secs.forEach(s=>flipObserver.observe(s));
 
-  // Safety net: ensure nothing stays permanently hidden
   setTimeout(()=>{ secs.forEach(s=>s.classList.add('in-view')); }, 4000);
 </script>
 </body>
