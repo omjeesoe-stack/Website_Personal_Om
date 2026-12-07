@@ -972,7 +972,7 @@ section {
   border-radius: 8px;
   padding: 1rem;
   font-family: var(--font-serif);
-  font-size: 0.95rem;
+  font-size: 0.96rem;
   line-height: 1.65;
   color: var(--ink);
   white-space: pre-wrap;
@@ -1822,7 +1822,7 @@ footer a { color: #F7DFB9; }
   </main>
 </div>
 
-<!-- CITATION MODAL WITH APA, MLA, HARVARD & VANCOUVER -->
+<!-- CITATION MODAL WITH TRUE ITALICS & RICH-TEXT COPY -->
 <div class="modal-backdrop" id="citeModal">
   <div class="modal-card">
     <div class="modal-head">
@@ -1839,7 +1839,7 @@ footer a { color: #F7DFB9; }
 
     <div class="cite-style-note" id="citeStyleLabel">APA 7th Edition Format</div>
     <div class="cite-box" id="citeText"></div>
-    <button type="button" class="cta-btn" id="copyCiteBtn" style="background:var(--crimson);color:#fff;border:none;width:100%">Copy Citation to Clipboard</button>
+    <button type="button" class="cta-btn" id="copyCiteBtn" style="background:var(--crimson);color:#fff;border:none;width:100%">Copy Formatted Citation</button>
   </div>
 </div>
 
@@ -1935,7 +1935,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Multi-Style Citation Engine (APA, MLA, Harvard, Vancouver)
+  // 4. Multi-Style Citation Engine (APA, MLA, Harvard, Vancouver with True Italics)
   const citeModal = document.getElementById('citeModal');
   const citeText = document.getElementById('citeText');
   const citeStyleLabel = document.getElementById('citeStyleLabel');
@@ -1945,6 +1945,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let currentPubData = null;
   let currentCiteStyle = 'apa';
+
+  function escapeHTML(str) {
+    return (str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
 
   function formatAuthorsAPA(list) {
     if (list.length === 1) return list[0];
@@ -1965,7 +1969,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function formatAuthorsVancouver(list) {
-    // Convert "Gupta, O. J." -> "Gupta OJ"
     const clean = list.map(a => {
       const parts = a.split(',');
       const last = parts[0].trim();
@@ -1976,37 +1979,47 @@ document.addEventListener('DOMContentLoaded', () => {
     return `${clean.slice(0, 6).join(', ')}, et al.`;
   }
 
-  function buildCitation(data, style) {
+  function buildCitationHTML(data, style) {
     const authors = data.authors.split(';').map(a => a.trim()).filter(Boolean);
-    const { year, title, journal, vol, issue, pages, doi, url } = data;
+    const year = escapeHTML(data.year);
+    const title = escapeHTML(data.title);
+    const journal = escapeHTML(data.journal);
+    const vol = escapeHTML(data.vol);
+    const issue = escapeHTML(data.issue);
+    const pages = escapeHTML(data.pages);
+    const doi = escapeHTML(data.doi);
+    const url = escapeHTML(data.url);
     const doiLink = doi ? `https://doi.org/${doi}` : url;
 
     if (style === 'apa') {
-      const authStr = formatAuthorsAPA(authors);
-      const volIssue = vol ? (issue ? `, ${vol}(${issue})` : `, ${vol}`) : '';
+      const authStr = escapeHTML(formatAuthorsAPA(authors));
+      let journalVolPart = `<em>${journal}</em>`;
+      if (vol) {
+        journalVolPart += `, <em>${vol}</em>${issue ? `(${issue})` : ''}`;
+      }
       const pageStr = pages ? `, ${pages}` : '';
-      return `${authStr} (${year}). ${title}. ${journal}${volIssue}${pageStr}.${doiLink ? ' ' + doiLink : ''}`;
+      return `${authStr} (${year}). ${title}. ${journalVolPart}${pageStr}.${doiLink ? ' ' + doiLink : ''}`;
     }
 
     if (style === 'mla') {
-      const authStr = formatAuthorsMLA(authors);
+      const authStr = escapeHTML(formatAuthorsMLA(authors));
       const volStr = vol ? `, vol. ${vol}` : '';
       const noStr = issue ? `, no. ${issue}` : '';
       const pageStr = pages ? `, pp. ${pages}` : '';
       const linkStr = doi ? `, doi:${doi}` : (url ? `, ${url}` : '');
-      return `${authStr}. "${title}." ${journal}${volStr}${noStr}, ${year}${pageStr}${linkStr}.`;
+      return `${authStr}. "${title}." <em>${journal}</em>${volStr}${noStr}, ${year}${pageStr}${linkStr}.`;
     }
 
     if (style === 'harvard') {
-      const authStr = formatAuthorsHarvard(authors);
+      const authStr = escapeHTML(formatAuthorsHarvard(authors));
       const volIssue = vol ? (issue ? `, ${vol}(${issue})` : `, ${vol}`) : '';
       const pageStr = pages ? `, pp. ${pages}` : '';
       const linkStr = doiLink ? ` Available at: ${doiLink}.` : '';
-      return `${authStr} (${year}) '${title}', ${journal}${volIssue}${pageStr}.${linkStr}`;
+      return `${authStr} (${year}) '${title}', <em>${journal}</em>${volIssue}${pageStr}.${linkStr}`;
     }
 
     if (style === 'vancouver') {
-      const authStr = formatAuthorsVancouver(authors);
+      const authStr = escapeHTML(formatAuthorsVancouver(authors));
       const volIssue = vol ? (issue ? `${vol}(${issue})` : `${vol}`) : '';
       const pageStr = pages ? `:${pages}` : '';
       const dateLoc = volIssue ? `${year};${volIssue}${pageStr}.` : `${year}.`;
@@ -2018,7 +2031,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const styleDescriptions = {
-    apa: 'APA 7th Edition Format',
+    apa: 'APA 7th Edition Format (Journal & Volume Italicized)',
     mla: 'MLA 9th Edition Format',
     harvard: 'Harvard Referencing Format',
     vancouver: 'Vancouver (ICMJE) Format'
@@ -2027,8 +2040,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function renderCitation() {
     if (!currentPubData) return;
     citeStyleLabel.textContent = styleDescriptions[currentCiteStyle] || '';
-    citeText.textContent = buildCitation(currentPubData, currentCiteStyle);
-    copyCiteBtn.textContent = 'Copy Citation to Clipboard';
+    citeText.innerHTML = buildCitationHTML(currentPubData, currentCiteStyle);
+    copyCiteBtn.textContent = 'Copy Formatted Citation';
   }
 
   document.querySelectorAll('.cite-btn').forEach(btn => {
@@ -2064,11 +2077,24 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.target === citeModal) citeModal.classList.remove('open');
   });
 
-  copyCiteBtn.addEventListener('click', () => {
-    navigator.clipboard.writeText(citeText.textContent).then(() => {
+  copyCiteBtn.addEventListener('click', async () => {
+    const htmlContent = citeText.innerHTML;
+    const plainContent = citeText.textContent;
+    try {
+      if (navigator.clipboard && window.ClipboardItem) {
+        const htmlBlob = new Blob([`<span style="font-family: 'Times New Roman', serif; font-size: 12pt;">${htmlContent}</span>`], { type: 'text/html' });
+        const textBlob = new Blob([plainContent], { type: 'text/plain' });
+        await navigator.clipboard.write([new ClipboardItem({ 'text/html': htmlBlob, 'text/plain': textBlob })]);
+      } else {
+        await navigator.clipboard.writeText(plainContent);
+      }
+      copyCiteBtn.textContent = '✓ Copied (With Italics Preserved)';
+      setTimeout(() => { copyCiteBtn.textContent = 'Copy Formatted Citation'; }, 2000);
+    } catch (err) {
+      await navigator.clipboard.writeText(plainContent);
       copyCiteBtn.textContent = '✓ Copied to Clipboard';
-      setTimeout(() => { copyCiteBtn.textContent = 'Copy Citation to Clipboard'; }, 1800);
-    });
+      setTimeout(() => { copyCiteBtn.textContent = 'Copy Formatted Citation'; }, 1800);
+    }
   });
 });
 </script>
