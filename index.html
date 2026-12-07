@@ -3,224 +3,902 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Om Jee Gupta, Assistant Professor of Marketing at Jaipuria Institute of Management, Lucknow. Research in consumer behaviour, healthcare marketing and management education.">
+<meta name="description" content="Dr. Om Jee Gupta, Professor of Marketing at Jaipuria Institute of Management, Lucknow. Research in consumer behaviour, healthcare marketing, dark patterns, and experiential management education.">
 <meta name="author" content="Om Jee Gupta">
-<meta name="theme-color" content="#7a1522">
+<meta name="theme-color" content="#6E121E">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Om Jee Gupta | Assistant Professor of Marketing">
-<meta property="og:description" content="Research, teaching, talks and consulting in consumer behaviour, healthcare marketing and management education.">
+<meta property="og:title" content="Dr. Om Jee Gupta | Marketing Scholar & Educator">
+<meta property="og:description" content="Research, experiential pedagogy, executive training (MDP), and consulting in consumer behaviour, healthcare marketing, and management education.">
 <meta property="og:image" content="https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%237a1522'/%3E%3Ctext x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Georgia'%3EOG%3C/text%3E%3C/svg%3E">
-<noscript><style>section:not(.hero){opacity:1!important;transform:none!important}</style></noscript>
-<title>Om Jee Gupta | Assistant Professor of Marketing</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236E121E'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='%23FAF7F2' font-family='Georgia,serif'%3EOG%3C/text%3E%3C/svg%3E">
+<title>Dr. Om Jee Gupta | Marketing Scholar &amp; Educator</title>
+
+<!-- Editorial Google Fonts for Warm Scholarly Aesthetic -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-:root{
-  --crimson:#9b1c2e;--crimson-dark:#7a1522;--crimson-soft:#c0394a;
-  --crimson-pale:#fdeef0;--pearl:#fdf8f5;--pearl-2:#f5ede8;
-  --white:#fff;--text:#1c1c1c;--muted:#6b7280;--border:#e8dcd8;
-  --shadow:0 2px 12px rgba(155,28,46,.08);--shadow-hover:0 6px 24px rgba(155,28,46,.15);
+:root {
+  --crimson: #821725;
+  --crimson-dark: #5E0F19;
+  --crimson-soft: #A62C3C;
+  --crimson-tint: #F8ECEE;
+  --gold: #B07D3B;
+  --gold-tint: #FBF5EB;
+  --bg-warm: #FAF7F2;
+  --bg-card: #FFFDF9;
+  --bg-subtle: #F3EDE4;
+  --ink: #1F1D1A;
+  --ink-soft: #4A453E;
+  --muted: #6E675F;
+  --border: #E6DDD0;
+  --border-strong: #D5C8B6;
+  --shadow-sm: 0 2px 10px rgba(31, 29, 26, 0.04);
+  --shadow-md: 0 8px 28px rgba(94, 15, 25, 0.08);
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius: 12px;
 }
-body{font-family:'Georgia',serif;background:var(--pearl);color:var(--text);line-height:1.75;font-size:15px}
-a{color:var(--crimson);text-decoration:none;transition:color .2s}
-a:hover{color:var(--crimson-dark);text-decoration:underline}
-img{max-width:100%}
 
-/* ── NAVBAR ── */
-nav{position:sticky;top:0;z-index:200;background:var(--crimson-dark);box-shadow:0 2px 16px rgba(0,0,0,.25)}
-.nav-wrap{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 1.5rem;height:54px}
-.nav-logo{color:#fff;font-size:14px;font-weight:bold;font-family:sans-serif;letter-spacing:.4px;white-space:nowrap}
-.nav-links{display:flex;gap:2px}
-.nav-links a{color:rgba(255,255,255,.8);font-family:sans-serif;font-size:12.5px;padding:6px 13px;border-radius:4px;transition:all .2s;letter-spacing:.2px}
-.nav-links a:hover{background:rgba(255,255,255,.15);color:#fff;text-decoration:none}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-serif);
+  background-color: var(--bg-warm);
+  color: var(--ink);
+  line-height: 1.75;
+  font-size: 16.5px;
+  -webkit-font-smoothing: antialiased;
+}
 
-/* ── HERO ── */
-.hero{background:linear-gradient(135deg,var(--crimson-dark) 0%,var(--crimson) 60%,#c0394a 100%);color:#fff;padding:4rem 1.5rem 3.5rem;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;background:rgba(255,255,255,.04)}
-.hero::after{content:'';position:absolute;left:-60px;bottom:-100px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,.03)}
-.hero-wrap{max-width:1080px;margin:0 auto;display:flex;gap:2.5rem;align-items:center;position:relative;z-index:1}
-.hero-photo{width:140px;height:140px;border-radius:50%;border:4px solid rgba(255,255,255,.35);flex-shrink:0;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.3)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.hero-text h1{font-size:2.2rem;font-weight:normal;letter-spacing:.3px;margin-bottom:.3rem}
-.hero-text .role{font-size:1rem;opacity:.88;font-family:sans-serif;margin-bottom:.15rem}
-.hero-text .inst{font-size:.88rem;opacity:.72;font-family:sans-serif;margin-bottom:1.1rem}
-.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1.25rem}
-.hero-tag{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:rgba(255,255,255,.9);font-family:sans-serif;font-size:11.5px;padding:3px 12px;border-radius:20px}
-.hero-links{display:flex;flex-wrap:wrap;gap:8px}
-.hero-link{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);color:#fff;font-family:sans-serif;font-size:12px;padding:6px 15px;border-radius:6px;transition:all .2s;display:flex;align-items:center;gap:5px}
-.hero-link:hover{background:rgba(255,255,255,.25);text-decoration:none;transform:translateY(-1px)}
+a { color: var(--crimson); text-decoration: none; transition: all 0.2s ease; }
+a:hover { color: var(--crimson-dark); }
+img { max-width: 100%; display: block; }
 
-/* ── STATS STRIP ── */
-.stats{background:var(--white);border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
-  .stats-wrap{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr)}
-.stat{text-align:center;padding:1.1rem .5rem;border-right:1px solid var(--border);transition:background .2s}
-.stat:last-child{border-right:none}
-.stat:hover{background:var(--crimson-pale)}
-.stat-n{font-size:1.5rem;font-weight:bold;color:var(--crimson);font-family:sans-serif;line-height:1}
-.stat-l{font-size:11px;color:var(--muted);font-family:sans-serif;margin-top:4px}
+/* ── TOP NAVIGATION ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(94, 15, 25, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.nav-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 60px;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #FFFDF9;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+.nav-monogram {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: rgba(255, 253, 249, 0.14);
+  border: 1px solid rgba(255, 253, 249, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  color: #FFFDF9;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-links a {
+  color: rgba(255, 253, 249, 0.82);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.nav-links a:hover, .nav-links a.active {
+  background: rgba(255, 253, 249, 0.16);
+  color: #FFFDF9;
+}
 
-/* ── LAYOUT ── */
-.page{max-width:1080px;margin:0 auto;padding:2.5rem 1.5rem;display:grid;grid-template-columns:260px 1fr;gap:2.25rem;align-items:start}
+/* ── HERO SECTION ── */
+.hero {
+  background: radial-gradient(circle at 85% 20%, #9E2434 0%, var(--crimson) 45%, var(--crimson-dark) 100%);
+  color: #FFFDF9;
+  padding: 4.25rem 1.5rem 3.75rem;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 253, 249, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+}
+.hero-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: 2.75rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.hero-photo-frame {
+  position: relative;
+  width: 168px;
+  height: 168px;
+}
+.hero-photo-frame::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 253, 249, 0.35);
+  pointer-events: none;
+}
+.hero-photo {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 253, 249, 0.85);
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  background: var(--crimson-dark);
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #F7DFB9;
+  margin-bottom: 0.55rem;
+}
+.hero-text h1 {
+  font-family: var(--font-serif);
+  font-size: 2.65rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.3px;
+  margin-bottom: 0.45rem;
+}
+.hero-role {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: rgba(255, 253, 249, 0.94);
+  margin-bottom: 0.2rem;
+}
+.hero-inst {
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  color: rgba(255, 253, 249, 0.78);
+  margin-bottom: 1.2rem;
+}
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.35rem;
+}
+.hero-tag {
+  background: rgba(255, 253, 249, 0.11);
+  border: 1px solid rgba(255, 253, 249, 0.22);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 500;
+  padding: 4px 13px;
+  border-radius: 999px;
+}
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hero-link {
+  background: rgba(255, 253, 249, 0.14);
+  border: 1px solid rgba(255, 253, 249, 0.28);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 7px 14px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.hero-link:hover {
+  background: #FFFDF9;
+  color: var(--crimson-dark);
+  transform: translateY(-1px);
+}
+
+/* ── IMPACT BAR ── */
+.stats {
+  background: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.stats-wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+}
+.stat {
+  text-align: center;
+  padding: 1.25rem 0.75rem;
+  border-right: 1px solid var(--border);
+  transition: background 0.2s;
+}
+.stat:last-child { border-right: none; }
+.stat:hover { background: var(--crimson-tint); }
+.stat-n {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--crimson);
+  line-height: 1.1;
+}
+.stat-l {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+}
+
+/* ── MAIN WORKSPACE LAYOUT ── */
+.page {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 2.75rem;
+  align-items: start;
+}
 
 /* ── SIDEBAR ── */
-.sidebar{display:flex;flex-direction:column;gap:1rem;position:sticky;top:70px}
-.scard{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:var(--shadow);transition:box-shadow .2s}
-.scard:hover{box-shadow:var(--shadow-hover)}
-.scard-head{background:var(--crimson);color:#fff;font-family:sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:.55rem 1rem}
-.scard-body{padding:.9rem 1rem}
-.scard-body p,.scard-body span{font-family:sans-serif;font-size:.82rem;color:var(--muted);line-height:1.65;display:block;margin-bottom:.2rem}
-.scard-body a{font-family:sans-serif;font-size:.82rem;color:var(--crimson);display:flex;align-items:center;gap:6px;padding:4px 0;border-bottom:1px solid var(--border);transition:all .2s}
-.scard-body a:last-child{border-bottom:none}
-.scard-body a:hover{color:var(--crimson-dark);padding-left:4px;text-decoration:none}
-.scard-body a::before{content:'›';font-size:14px;color:var(--crimson-soft)}
-.itag{display:inline-block;background:var(--crimson-pale);color:var(--crimson);font-family:sans-serif;font-size:11px;padding:3px 9px;border-radius:20px;margin:2px;border:1px solid #f0c0c8;transition:all .2s}
-.itag:hover{background:var(--crimson);color:#fff}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: 78px;
+}
+.scard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.scard-head {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  color: var(--crimson-dark);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.7rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.scard-body { padding: 1rem 1.1rem; }
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+  padding: 5px 0;
+  border-bottom: 1px dashed var(--border);
+}
+.contact-row:last-child { border-bottom: none; }
+.contact-row a { color: var(--ink-soft); word-break: break-all; }
+.contact-row a:hover { color: var(--crimson); }
+.copy-btn {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.copy-btn:hover { background: var(--crimson); color: #fff; border-color: var(--crimson); }
 
-/* ── MAIN ── */
-main{min-width:0}
-section{margin-bottom:2.75rem;scroll-margin-top:70px}
-.sec-head{display:flex;align-items:center;gap:.75rem;margin-bottom:1.4rem}
-.sec-head h2{font-size:1.25rem;font-weight:normal;color:var(--crimson-dark);font-family:'Georgia',serif}
-.sec-line{flex:1;height:2px;background:linear-gradient(to right,var(--crimson),transparent)}
+.profile-list a {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+}
+.profile-list a:last-child { border-bottom: none; }
+.profile-list a:hover { color: var(--crimson); padding-left: 4px; }
+.profile-list a span.arrow { color: var(--gold); font-weight: bold; }
 
-/* ── ABOUT ── */
-.about-text{font-size:.94rem;line-height:1.9;margin-bottom:.85rem;color:var(--text)}
-.highlight{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--crimson);border-radius:0 6px 6px 0;padding:1rem 1.2rem;margin:1.1rem 0;font-family:sans-serif;font-size:.875rem;color:var(--muted);box-shadow:var(--shadow)}
-.highlight strong{color:var(--crimson-dark);display:block;margin-bottom:.2rem}
+.itag {
+  display: inline-block;
+  background: var(--crimson-tint);
+  color: var(--crimson-dark);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin: 3px 2px;
+  border: 1px solid rgba(130, 23, 37, 0.16);
+}
+.method-pill {
+  display: inline-block;
+  background: var(--bg-subtle);
+  color: var(--ink-soft);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin: 3px 2px;
+  border: 1px solid var(--border);
+}
+
+.pipeline-item {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+  padding-left: 12px;
+  border-left: 2px solid var(--gold);
+  margin-bottom: 0.75rem;
+}
+.pipeline-item:last-child { margin-bottom: 0; }
+.pipeline-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gold);
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+/* ── MAIN CONTENT SECTIONS ── */
+main { min-width: 0; }
+section {
+  margin-bottom: 3.5rem;
+  scroll-margin-top: 82px;
+}
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.65rem;
+}
+.sec-head h2 {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--crimson-dark);
+  letter-spacing: -0.2px;
+}
+.sec-sub {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+/* ── ABOUT & THOUGHT LEADERSHIP ── */
+.about-lead {
+  font-size: 1.12rem;
+  line-height: 1.85;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+.about-text {
+  font-size: 0.98rem;
+  line-height: 1.85;
+  color: var(--ink-soft);
+  margin-bottom: 1rem;
+}
+.highlight-banner {
+  background: linear-gradient(to right, var(--gold-tint), var(--bg-card));
+  border: 1px solid #E5D3B3;
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 1.1rem 1.35rem;
+  margin: 1.4rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.highlight-banner strong {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--crimson-dark);
+  display: block;
+}
+.highlight-banner span {
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.highlight-badge {
+  background: var(--crimson);
+  color: #FFFDF9;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  letter-spacing: 0.4px;
+}
+
+.spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.spotlight-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.spotlight-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.spotlight-kicker {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+.spotlight-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+  margin-bottom: 0.45rem;
+}
+.spotlight-desc {
+  font-family: var(--font-sans);
+  font-size: 0.79rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
 
 /* ── EDUCATION ── */
-.edu-grid{display:flex;flex-direction:column;gap:.85rem}
-.edu-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;display:grid;grid-template-columns:auto 1fr;gap:0 1rem;align-items:start;box-shadow:var(--shadow);transition:box-shadow .2s}
-.edu-card:hover{box-shadow:var(--shadow-hover)}
-.edu-year{font-family:sans-serif;font-size:12px;color:var(--white);background:var(--crimson);padding:3px 8px;border-radius:4px;white-space:nowrap;margin-top:3px}
-.edu-deg{font-weight:bold;font-size:.93rem;color:var(--text);margin-bottom:.15rem}
-.edu-inst{font-family:sans-serif;font-size:.83rem;color:var(--crimson);margin-bottom:.1rem}
-.edu-note{font-family:sans-serif;font-size:.8rem;color:var(--muted);font-style:italic}
-.iima-pill{display:inline-block;background:#7a1522;color:#fff;font-size:10px;font-family:sans-serif;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:middle}
+.edu-grid { display: flex; flex-direction: column; gap: 0.9rem; }
+.edu-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 1rem;
+  align-items: start;
+  box-shadow: var(--shadow-sm);
+}
+.edu-year {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--crimson-dark);
+  background: var(--crimson-tint);
+  border: 1px solid rgba(130, 23, 37, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+.edu-deg {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+.edu-inst {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--crimson);
+  margin-bottom: 0.2rem;
+}
+.edu-note {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-style: italic;
+}
+.iima-pill {
+  display: inline-block;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
 
-/* ── PUBLICATIONS ── */
-.pub-filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1.2rem}
-.filter-btn{font-family:sans-serif;font-size:12px;padding:5px 14px;border-radius:20px;border:1px solid var(--border);background:var(--white);color:var(--muted);cursor:pointer;transition:all .2s}
-.filter-btn:hover,.filter-btn.active{background:var(--crimson);color:#fff;border-color:var(--crimson)}
-.pub-item{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin-bottom:.75rem;box-shadow:var(--shadow);transition:box-shadow .2s}
-.pub-item:hover{box-shadow:var(--shadow-hover)}
-.pub-badges{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:.5rem}
-.badge{font-family:sans-serif;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:3px}
-.bq1{background:#fdeef0;color:#7a1522;border:1px solid #f0c0c8}
-.bq2{background:#fff3e0;color:#8b4513;border:1px solid #f0d5b0}
-.bq3{background:#fef9e0;color:#856404;border:1px solid #e8d888}
-.bq4{background:#f0f0f0;color:#555;border:1px solid #ddd}
-.bwos{background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5}
-.bsco{background:#e8f5e9;color:#1b5e20;border:1px solid #a0d0a8}
-.pub-title{font-size:.9rem;line-height:1.6;color:var(--text);margin-bottom:.35rem}
-.pub-meta{font-family:sans-serif;font-size:.8rem;color:var(--muted)}
-.pub-journal{font-style:italic;color:var(--crimson-dark)}
-.pub-doi{display:inline-block;margin-top:.35rem;font-family:sans-serif;font-size:.78rem;color:var(--crimson);background:var(--crimson-pale);padding:2px 8px;border-radius:3px;transition:background .2s}
-.pub-doi:hover{background:var(--crimson);color:#fff;text-decoration:none}
+/* ── PUBLICATIONS & INTERACTIVE FILTERING ── */
+.pub-controls {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+.pub-search {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--bg-warm);
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+  outline: none;
+}
+.pub-search:focus { border-color: var(--crimson); background: #fff; }
+.pub-filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.filter-btn {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-warm);
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--crimson);
+  color: #FFFDF9;
+  border-color: var(--crimson);
+}
+.pub-count-label {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-left: auto;
+}
 
-/* ── EXPERIENCE ── */
-.exp-item{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.2rem;margin-bottom:.75rem;box-shadow:var(--shadow);transition:box-shadow .2s;border-left:4px solid var(--crimson)}
-.exp-item:hover{box-shadow:var(--shadow-hover)}
-.exp-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;margin-bottom:.25rem}
-.exp-role{font-weight:bold;font-size:.93rem}
-.exp-period{font-family:sans-serif;font-size:.8rem;color:var(--white);background:var(--crimson-soft);padding:2px 9px;border-radius:3px}
-.exp-org{font-family:sans-serif;font-size:.85rem;color:var(--crimson);margin-bottom:.3rem}
-.exp-courses{font-family:sans-serif;font-size:.82rem;color:var(--muted)}
+.pub-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--crimson);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 0.85rem;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.pub-item:hover { box-shadow: var(--shadow-md); }
+.pub-item.hidden { display: none; }
+.pub-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 0.55rem; }
+.badge {
+  font-family: var(--font-sans);
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.2px;
+}
+.bq1 { background: #FBE9EB; color: #7A1522; border: 1px solid #EABEC4; }
+.bq2 { background: #FDF3E3; color: #8A5314; border: 1px solid #EBD1A5; }
+.bq3 { background: #F5F2EB; color: #5C5346; border: 1px solid #DCD4C4; }
+.bq4 { background: #F2F2F2; color: #555; border: 1px solid #DDD; }
+.bwos { background: #EBF1FA; color: #1E427A; border: 1px solid #BDD0EE; }
+.bsco { background: #EAF5EE; color: #1B5932; border: 1px solid #B6DEC4; }
+.pub-title {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+.pub-journal { font-style: italic; color: var(--crimson-dark); font-weight: 500; }
+.pub-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pub-doi, .cite-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--crimson);
+  background: var(--crimson-tint);
+  border: 1px solid rgba(130, 23, 37, 0.18);
+  padding: 3px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.pub-doi:hover, .cite-btn:hover { background: var(--crimson); color: #fff; }
+.cite-btn { background: var(--bg-subtle); color: var(--ink-soft); border-color: var(--border); }
+.cite-btn:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.sub-sec-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--crimson-dark);
+  margin: 2.25rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--border-strong);
+}
+
+/* ── TEACHING & EXPERIENCE ── */
+.exp-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.3rem;
+  margin-bottom: 0.85rem;
+  box-shadow: var(--shadow-sm);
+}
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+.exp-role { font-family: var(--font-serif); font-weight: 600; font-size: 1.04rem; color: var(--ink); }
+.exp-period {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--crimson-dark);
+  background: var(--crimson-tint);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+.exp-org { font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; color: var(--crimson); margin-bottom: 0.35rem; }
+.exp-courses { font-family: var(--font-sans); font-size: 0.81rem; color: var(--muted); }
+
+/* ── CONFERENCES & TALKS ── */
+.conf-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  box-shadow: var(--shadow-sm);
+}
+.conf-title { font-family: var(--font-serif); font-size: 0.98rem; font-weight: 500; color: var(--ink); margin-bottom: 0.3rem; line-height: 1.5; }
+.conf-venue { font-family: var(--font-sans); font-size: 0.79rem; color: var(--muted); }
+.conf-award {
+  display: inline-block;
+  background: var(--gold-tint);
+  color: #8A5314;
+  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 4px;
+  margin-left: 6px;
+  border: 1px solid #E5C896;
+}
 
 /* ── PATENTS ── */
-.patent-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem 1.2rem;margin-bottom:.75rem;display:grid;grid-template-columns:auto 1fr;gap:.75rem;align-items:center;box-shadow:var(--shadow);transition:box-shadow .2s}
-.patent-card:hover{box-shadow:var(--shadow-hover)}
-.patent-icon{width:42px;height:42px;background:var(--crimson-pale);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
-.patent-title{font-weight:bold;font-size:.88rem;color:var(--text);margin-bottom:.2rem}
-.patent-num{font-family:sans-serif;font-size:.78rem;color:var(--muted)}
-
-/* ── CONFERENCES ── */
-.conf-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:.9rem 1.1rem;margin-bottom:.65rem;box-shadow:var(--shadow);transition:box-shadow .2s}
-.conf-card:hover{box-shadow:var(--shadow-hover)}
-.conf-title{font-size:.88rem;color:var(--text);margin-bottom:.3rem;line-height:1.55}
-.conf-venue{font-family:sans-serif;font-size:.78rem;color:var(--muted)}
-.conf-award{display:inline-block;background:#fef3c7;color:#92400e;font-size:10px;font-family:sans-serif;font-weight:700;padding:2px 8px;border-radius:3px;margin-left:6px;border:1px solid #f5d08a}
+.patent-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 0.85rem;
+  display: grid;
+  grid-template-columns: 46px 1fr;
+  gap: 1rem;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+.patent-icon {
+  width: 46px;
+  height: 46px;
+  background: var(--gold-tint);
+  border: 1px solid #E5D3B3;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+.patent-title { font-family: var(--font-serif); font-weight: 600; font-size: 0.98rem; color: var(--ink); margin-bottom: 0.2rem; }
+.patent-num { font-family: var(--font-sans); font-size: 0.78rem; color: var(--muted); }
 
 /* ── CONSULTING ── */
-.offer-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-bottom:1.5rem}
-.offer-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:all .25s;border-top:3px solid var(--crimson)}
-.offer-card:hover{transform:translateY(-3px)}
-.offer-card.c-teal{border-top-color:#0d9488}
-.offer-card.c-teal .offer-icon{color:#0d9488}
-.offer-card.c-amber{border-top-color:#d97706}
-.offer-card.c-amber .offer-icon{color:#d97706}
-.offer-card.c-indigo{border-top-color:#4338ca}
-.offer-card.c-indigo .offer-icon{color:#4338ca}
-.offer-card.c-rose{border-top-color:#be185d}
-.offer-card.c-rose .offer-icon{color:#be185d}
-.offer-group-label.c-teal{color:#0d9488}
-.offer-group-label.c-amber{color:#d97706}
-.offer-group-label.c-indigo{color:#4338ca}
-.offer-group-label.c-rose{color:#be185d}
-.offer-card:hover{box-shadow:var(--shadow-hover)}
-.offer-icon{font-size:1.5rem;margin-bottom:.5rem}
-.offer-title{font-weight:bold;font-size:.92rem;color:var(--text);margin-bottom:.35rem}
-.offer-desc{font-family:sans-serif;font-size:.8rem;color:var(--muted);line-height:1.6}
-.offer-group-label{font-family:sans-serif;font-size:11px;color:var(--crimson-dark);text-transform:uppercase;letter-spacing:.6px;font-weight:700;margin:1.3rem 0 .7rem}
-.offer-group-label:first-child{margin-top:0}
-.cta-box{background:linear-gradient(135deg,var(--crimson-dark) 0%,var(--crimson) 100%);border-radius:10px;padding:1.6rem 1.5rem;text-align:center;color:#fff;margin-top:.5rem}
-.cta-box h3{font-family:'Georgia',serif;font-weight:normal;font-size:1.2rem;margin-bottom:.4rem}
-.cta-box p{font-family:sans-serif;font-size:.85rem;opacity:.88;margin-bottom:1rem}
-.cta-btn{display:inline-block;background:#fff;color:var(--crimson-dark);font-family:sans-serif;font-weight:700;font-size:.9rem;padding:.7rem 1.6rem;border-radius:6px;transition:all .2s}
-.cta-btn:hover{background:var(--crimson-pale);text-decoration:none}
-
-/* ── SPARKLE ACCENTS PER TAB ── */
-#about .sec-line{background:linear-gradient(to right,var(--crimson),transparent)}
-#education .sec-line{background:linear-gradient(to right,#4338ca,transparent)}
-#education h2{color:#4338ca}
-#publications .sec-line{background:linear-gradient(to right,#d97706,transparent)}
-#publications h2{color:#d97706}
-#patents .sec-line{background:linear-gradient(to right,#0d9488,transparent)}
-#patents h2{color:#0d9488}
-#teaching .sec-line{background:linear-gradient(to right,#be185d,transparent)}
-#teaching h2{color:#be185d}
-#conferences .sec-line{background:linear-gradient(to right,#7c3aed,transparent)}
-#conferences h2{color:#7c3aed}
-#consulting .sec-line{background:linear-gradient(to right,#0d9488,#d97706,#4338ca,#be185d)}
-#contact .sec-line{background:linear-gradient(to right,var(--crimson),transparent)}
-
-#education .edu-card{border-left:3px solid #4338ca}
-#publications .pub-item{border-left:3px solid #d97706}
-.patent-card{border-left:3px solid #0d9488}
-#teaching .exp-item{border-left:3px solid #be185d}
-.conf-card{border-left:3px solid #7c3aed}
-
-/* ── FLIP-IN TRANSITION BETWEEN SECTIONS ── */
-section:not(.hero){opacity:0;transform:scaleY(0.97) translateY(20px);transform-origin:top center;transition:opacity 900ms ease, transform 900ms ease;will-change:transform,opacity}
-section:not(.hero).in-view{opacity:1;transform:scaleY(1) translateY(0)}
-section.hero{opacity:1;transform:none}
-html{scroll-behavior:smooth}
-
-/* ── CONTACT ── */
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.85rem;margin-bottom:1.5rem}
-.contact-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1rem;text-align:center;box-shadow:var(--shadow);transition:box-shadow .2s}
-.contact-card:hover{box-shadow:var(--shadow-hover)}
-.contact-icon{font-size:1.4rem;margin-bottom:.35rem}
-.contact-lbl{font-family:sans-serif;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:.2rem}
-.contact-val{font-family:sans-serif;font-size:.82rem;color:var(--crimson);word-break:break-all}
-.profile-buttons{display:flex;flex-wrap:wrap;gap:.6rem}
-.profile-btn{background:var(--crimson);color:#fff;font-family:sans-serif;font-size:12.5px;padding:8px 18px;border-radius:6px;transition:all .2s;display:inline-block}
-.profile-btn:hover{background:var(--crimson-dark);text-decoration:none;transform:translateY(-1px)}
-
-footer{background:var(--crimson-dark);color:rgba(255,255,255,.6);text-align:center;padding:1.5rem;font-family:sans-serif;font-size:12px}
-footer a{color:rgba(255,255,255,.75)}
-
-@media(max-width:720px){
-  .page{grid-template-columns:1fr}
-  .sidebar{position:static}
-  .stats-wrap{grid-template-columns:repeat(3,1fr)}
-  .hero-wrap{flex-direction:column;text-align:center}
-  .hero-links,.hero-tags{justify-content:center}
-  .hero-photo{display:none}
-  .contact-grid{grid-template-columns:1fr}
-  .nav-links a{font-size:11px;padding:5px 8px}
+.offer-group-label {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem;
 }
-@media(prefers-reduced-motion:reduce){section:not(.hero){opacity:1!important;transform:none!important;transition:none!important}*{scroll-behavior:auto!important}}
+.offer-group-label:first-of-type { margin-top: 0.5rem; }
+.offer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1rem; }
+.offer-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--crimson);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.offer-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.offer-icon { font-size: 1.4rem; margin-bottom: 0.5rem; }
+.offer-title { font-family: var(--font-serif); font-weight: 600; font-size: 1.02rem; color: var(--ink); margin-bottom: 0.35rem; }
+.offer-desc { font-family: var(--font-sans); font-size: 0.81rem; color: var(--muted); line-height: 1.6; }
+
+/* ── CONTACT & CTA ── */
+.cta-box {
+  background: linear-gradient(135deg, var(--crimson-dark) 0%, var(--crimson) 100%);
+  border-radius: var(--radius);
+  padding: 1.85rem 1.75rem;
+  text-align: center;
+  color: #FFFDF9;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+.cta-box h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.35rem; margin-bottom: 0.45rem; }
+.cta-box p { font-family: var(--font-sans); font-size: 0.86rem; opacity: 0.88; max-width: 560px; margin: 0 auto 1.15rem; }
+.cta-btn {
+  display: inline-block;
+  background: #FFFDF9;
+  color: var(--crimson-dark);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 0.86rem;
+  padding: 0.75rem 1.6rem;
+  border-radius: 8px;
+}
+.cta-btn:hover { background: var(--gold-tint); color: var(--crimson-dark); transform: translateY(-1px); }
+
+.contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.9rem; margin-bottom: 1.5rem; }
+.contact-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem;
+  box-shadow: var(--shadow-sm);
+}
+.contact-lbl { font-family: var(--font-sans); font-size: 0.7rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 0.25rem; }
+.contact-val { font-family: var(--font-sans); font-size: 0.84rem; color: var(--ink); word-break: break-word; }
+
+/* ── CITATION MODAL ── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(31, 29, 26, 0.55);
+  backdrop-filter: blur(3px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  padding: 1rem;
+}
+.modal-backdrop.open { display: flex; }
+.modal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  max-width: 560px;
+  width: 100%;
+  padding: 1.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+.modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; }
+.modal-head h4 { font-family: var(--font-serif); font-size: 1.2rem; color: var(--crimson-dark); }
+.modal-close { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--muted); }
+.cite-box {
+  background: var(--bg-warm);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem;
+  font-family: monospace;
+  font-size: 0.8rem;
+  color: var(--ink);
+  white-space: pre-wrap;
+  margin-bottom: 1rem;
+}
+
+footer {
+  background: var(--crimson-dark);
+  color: rgba(255, 253, 249, 0.72);
+  text-align: center;
+  padding: 2rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+footer a { color: #F7DFB9; }
+
+@media (max-width: 860px) {
+  .page { grid-template-columns: 1fr; gap: 2rem; }
+  .sidebar { position: static; }
+  .spotlight-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .stats-wrap { grid-template-columns: repeat(3, 1fr); }
+  .hero-wrap { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 1.5rem; }
+  .hero-photo-frame, .hero-photo { width: 124px; height: 124px; }
+  .hero-text h1 { font-size: 2.05rem; }
+  .hero-links, .hero-tags { justify-content: center; }
+  .offer-grid, .contact-grid { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
 </style>
 </head>
 <body>
@@ -228,14 +906,17 @@ footer a{color:rgba(255,255,255,.75)}
 <!-- NAVBAR -->
 <nav>
   <div class="nav-wrap">
-    <span class="nav-logo">Om Jee Gupta</span>
+    <a href="#" class="nav-brand">
+      <span class="nav-monogram">OG</span>
+      <span>Dr. Om Jee Gupta</span>
+    </a>
     <div class="nav-links">
       <a href="#about">About</a>
-      <a href="#education">Education</a>
       <a href="#publications">Research</a>
       <a href="#teaching">Teaching</a>
-      <a href="#conferences">Talks</a>
+      <a href="#conferences">Talks &amp; MDP</a>
       <a href="#patents">Patents</a>
+      <a href="#education">Education</a>
       <a href="#consulting">Consulting</a>
       <a href="#contact">Contact</a>
     </div>
@@ -243,512 +924,24 @@ footer a{color:rgba(255,255,255,.75)}
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<header class="hero">
   <div class="hero-wrap">
-    <div class="hero-photo"><img src="Om_Photo.jpg" alt="Om Jee Gupta" onerror="this.onerror=null;this.src='https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg'"></div>
+    <div class="hero-photo-frame">
+      <div class="hero-photo">
+        <img src="Om_Photo.jpg" alt="Dr. Om Jee Gupta" onerror="this.onerror=null;this.src='https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg'">
+      </div>
+    </div>
     <div class="hero-text">
-      <h1>Om Jee Gupta</h1>
-      <div class="role">Assistant Professor of Marketing</div>
-      <div class="inst">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Ph.D., BHU (2021) &nbsp;·&nbsp; IIMA Alumni</div>
-      <div class="inst" style="margin-top:.2rem;opacity:.8">Chairperson, Centre for Learning and Teaching Advancement (CLTA)</div>
+      <div class="hero-eyebrow">Marketing Scholar &nbsp;·&nbsp; Experiential Educator &nbsp;·&nbsp; Chair, CLTA</div>
+      <h1>Dr. Om Jee Gupta</h1>
+      <div class="hero-role">Assistant Professor of Marketing</div>
+      <div class="hero-inst">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Ph.D., Banaras Hindu University &nbsp;·&nbsp; IIM Ahmedabad Alumni (46th FDP)</div>
       <div class="hero-tags">
-        <span class="hero-tag">Consumer Behaviour</span>
-        <span class="hero-tag">Healthcare Marketing</span>
-        <span class="hero-tag">Management Education</span>
+        <span class="hero-tag">Consumer Psychology</span>
+        <span class="hero-tag">Healthcare &amp; Digital Adoption</span>
+        <span class="hero-tag">Experiential Management Pedagogy</span>
         <span class="hero-tag">SEM · CFA · PLS-SEM</span>
       </div>
       <div class="hero-links">
-        <a class="hero-link" href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank" rel="noopener noreferrer">&#128101; LinkedIn</a>
-        <a class="hero-link" href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank" rel="noopener noreferrer">&#127979; Faculty Page</a>
-        <a class="hero-link" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">&#128269; ResearchGate</a>
-        <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">&#127891; Scholar</a>
-        <a class="hero-link" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">&#128196; Scopus</a>
-        <a class="hero-link" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank" rel="noopener noreferrer">&#127979; CLTA</a>
-        <a class="hero-link" href="https://www.youtube.com/@omjeegupta7" target="_blank" rel="noopener noreferrer">&#127910; YouTube</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- STATS -->
-<div class="stats">
-  <div class="stats-wrap">
-    <div class="stat"><div class="stat-n">12+</div><div class="stat-l">Yrs Total Experience</div></div>
-    <div class="stat"><div class="stat-n">20</div><div class="stat-l">Journal Papers</div></div>
-    <div class="stat"><div class="stat-n">7</div><div class="stat-l">Book Chapters</div></div>
-    <div class="stat"><div class="stat-n">3</div><div class="stat-l">Patents</div></div>
-    <div class="stat"><div class="stat-n">2×</div><div class="stat-l">Best Paper Award</div></div>
-    <div class="stat"><div class="stat-n">IIM-A</div><div class="stat-l">FDP Alumni</div></div>
-  </div>
-</div>
-
-<!-- PAGE BODY -->
-<div class="page">
-
-  <!-- SIDEBAR -->
-  <aside class="sidebar">
-    <div class="scard">
-      <div class="scard-head">Contact</div>
-      <div class="scard-body">
-        <span>📧 <a href="mailto:omjee.soe@hotmail.com" style="display:inline">omjee.soe@hotmail.com</a></span>
-        <span>📧 <a href="mailto:om.bhu@zohomail.in" style="display:inline">om.bhu@zohomail.in</a></span>
-        <span>📧 <a href="mailto:omjee.gupta@jaipuria.ac.in" style="display:inline">omjee.gupta@jaipuria.ac.in</a></span>
-        <span style="margin-top:.4rem">📱 +91-971 322 9886</span>
-        <span>📍 Lucknow, India</span>
-      </div>
-    </div>
-
-    <div class="scard">
-      <div class="scard-head">Academic Profiles</div>
-      <div class="scard-body">
-        <a href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank" rel="noopener noreferrer">Jaipuria Faculty Page</a>
-        <a href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">ResearchGate</a>
-        <a href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">Scopus Author Profile</a>
-        <a href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank" rel="noopener noreferrer">CLTA — Centre for Learning and Teaching Advancement</a>
-        <a href="https://www.youtube.com/@omjeegupta7" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
-      </div>
-    </div>
-
-    <div class="scard">
-      <div class="scard-head">Research Interests</div>
-      <div class="scard-body" style="padding-top:.7rem">
-        <span class="itag">Consumer Behaviour</span>
-        <span class="itag">Healthcare Marketing</span>
-        <span class="itag">Management Education</span>
-        <span class="itag">Chinese Products</span>
-        <span class="itag">Foreign Products</span>
-        <span class="itag">Indian Ethos</span>
-      </div>
-    </div>
-
-    <div class="scard">
-      <div class="scard-head">Methods &amp; Tools</div>
-      <div class="scard-body">
-        <span>SEM · CFA · PLS-SEM</span>
-        <span>SPSS · AMOS · R-Studio</span>
-        <span>Bibliometric Analysis</span>
-        <span>Scale Development</span>
-        <span>Grounded Theory</span>
-        <span>Mixed Methods</span>
-      </div>
-    </div>
-  </aside>
-
-  <!-- MAIN -->
-  <main>
-
-    <!-- ABOUT -->
-    <section id="about">
-      <div class="sec-head"><h2>About</h2><div class="sec-line"></div></div>
-      <p class="about-text">I am an Assistant Professor of Marketing at the Jaipuria Institute of Management, Lucknow (since January 2023). I hold a Ph.D. in Marketing from Banaras Hindu University and an MBA in International Business from Devi Ahilya Vishwavidyalaya. I am a proud alumnus of the <strong>46th Faculty Development Programme at IIM Ahmedabad</strong> (April–May 2026).</p>
-      <p class="about-text">My research centres on consumer behaviour, healthcare marketing, and management education, employing structural equation modelling, CFA, PLS-SEM, and qualitative methods. My work appears in <em>Journal of Health Organization and Management</em>, <em>International Journal of Management Education</em>, <em>International Journal of Quality and Service Sciences</em>, and other Scopus Q1–Q2 journals.</p>
-      <div class="highlight">
-        <strong>🏛 IIMA Alumni — 46th FDP in Pedagogy &amp; Research Methods</strong>
-        Indian Institute of Management Ahmedabad &nbsp;·&nbsp; April 7 – May 21, 2026
-      </div>
-      <p class="about-text">I serve as a member of the <strong>AIDEDU ERASMUS+ EU Project</strong> (2023–ongoing), an international initiative on inclusive digitized education, with visits to institutions in Nepal and Spain. I also conduct Management Development Programmes for organisations including BPCL, IOCL, and Annpurna Finance.</p>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education">
-      <div class="sec-head"><h2>Education &amp; Credentials</h2><div class="sec-line"></div></div>
-      <div class="edu-grid">
-        <div class="edu-card">
-          <span class="edu-year">2021</span>
-          <div>
-            <div class="edu-deg">Ph.D. in Marketing</div>
-            <div class="edu-inst">Banaras Hindu University — Institute of Management Studies</div>
-            <div class="edu-note">Dissertation: "Impact of Chinese Products on Consumer Purchase Intention"</div>
-          </div>
-        </div>
-        <div class="edu-card">
-          <span class="edu-year">2026</span>
-          <div>
-            <div class="edu-deg">Faculty Development Programme — Pedagogy &amp; Research Methods <span class="iima-pill">IIMA Alumni</span></div>
-            <div class="edu-inst">Indian Institute of Management, Ahmedabad — 46th FDP</div>
-            <div class="edu-note">April 7 – May 21, 2026</div>
-          </div>
-        </div>
-        <div class="edu-card">
-          <span class="edu-year">2012</span>
-          <div>
-            <div class="edu-deg">MBA, International Business</div>
-            <div class="edu-inst">Devi Ahilya Vishwavidyalaya — School of Economics</div>
-          </div>
-        </div>
-        <div class="edu-card">
-          <span class="edu-year">2009</span>
-          <div>
-            <div class="edu-deg">BA — Economics &amp; Sociology</div>
-            <div class="edu-inst">VBS Purvanchal University, KBPG College</div>
-          </div>
-        </div>
-        <div class="edu-card">
-          <span class="edu-year">2013</span>
-          <div>
-            <div class="edu-deg">UGC NET Qualified — Management</div>
-            <div class="edu-inst">National Eligibility Test</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PUBLICATIONS -->
-    <section id="publications">
-      <div class="sec-head"><h2>Research &amp; Publications</h2><div class="sec-line"></div></div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bwos">Web of Science</span></div>
-        <div class="pub-title">Rai, P., Gupta, O. J., Darda, P. &amp; Sharma, K. (2026). Exploring Consumer Psychology and Purchase Intent for Newly Arrived Apparel in Retail Establishments: A Gender-Moderated Study. <span class="pub-journal">International Journal of Fashion Design, Technology and Education,</span> 1–15.</div>
-        <a class="pub-doi" href="https://doi.org/10.1080/17543266.2026.2758109" target="_blank" rel="noopener noreferrer">DOI: 10.1080/17543266.2026.2758109</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span></div>
-        <div class="pub-title">Gupta, O. J., Patra, S. K., Parihar, S. S., Mishra, M. K., Jurayeva, S., Mirzakhmedov, M., Kanan, M. &amp; Al-Sartawi, A. M. A. M. (2026). Harnessing Influencing Power: Moderating Effect of Content Quality on Intention and Behaviour for Gen Z’s Green Cosmetic Purchases. <span class="pub-journal">International Journal of Operations and Quantitative Management, 32</span>(1), 305–323.</div>
-        <a class="pub-doi" href="https://submissions.ijoqm.org/index.php/ijoqm/article/view/670" target="_blank" rel="noopener noreferrer">Article link</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq4">Scopus Q4</span></div>
-        <div class="pub-title">Yadav, S., Gupta, O. J. &amp; Mishra, V. (2026). Operational Excellence in Healthcare through Artificial Intelligence: A Shingo Framework Perspective. <span class="pub-journal">Issues in Information Systems, 27</span>(1), 572–587.</div>
-        <a class="pub-doi" href="https://doi.org/10.48009/1_iis_2026_139" target="_blank" rel="noopener noreferrer">DOI: 10.48009/1_iis_2026_139</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq1">Scopus Q1</span></div>
-        <div class="pub-title">Gupta, O. J. &amp; Bariar, S. (2026). Generation Z and Quality Standards in Management Education: Developing a Tri-Dimensional Scale for Excellence. <span class="pub-journal">International Journal of Educational Reform.</span></div>
-        <a class="pub-doi" href="https://doi.org/10.1177/10567879261472821" target="_blank" rel="noopener noreferrer">DOI: 10.1177/10567879261472821</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span></div>
-        <div class="pub-title">Gupta, O. J. &amp; Choudhury, M. (2026). Unveiling the Role of Peer Influence in the Adoption of Eco-Friendly Smartphones. <span class="pub-journal">International Journal of Quality and Service Sciences.</span></div>
-        <a class="pub-doi" href="https://doi.org/10.1108/IJQSS-09-2025-0226" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJQSS-09-2025-0226</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq4">ABDC-C</span></div>
-        <div class="pub-title">Darda, P. &amp; Gupta, O. J. (2026). Shadows in the Feed: A Critical Examination of Dark Patterns and User Manipulation on Social Media. <span class="pub-journal">Asian Journal of Business Ethics,</span> 1–21.</div>
-        <a class="pub-doi" href="https://doi.org/10.1007/s13520-026-00254-2" target="_blank" rel="noopener noreferrer">DOI: 10.1007/s13520-026-00254-2</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span><span class="badge bwos">Web of Science</span></div>
-        <div class="pub-title">Gupta, O. J., Singh, K., Yadav, S., Darda, P. &amp; Parihar, S. S. (2025). Post-Pandemic Healthcare Choices: SERVQUAL Model and the Influence of Hospital Image. <span class="pub-journal">Journal of Health Organization and Management, 39</span>(7), 1380–1400.</div>
-        <a class="pub-doi" href="https://doi.org/10.1108/JHOM-01-2024-0002" target="_blank" rel="noopener noreferrer">DOI: 10.1108/JHOM-01-2024-0002</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span></div>
-        <div class="pub-title">Parihar, S. S., Rana, S., Gupta, O. J. &amp; Srivastava, V. (2025). What Helps in Enhancing Pharma Sales? Interplay Between Technology and Human Interaction. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 20</span>(2), 311–329.</div>
-        <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-10-2024-0104" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-10-2024-0104</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq4">Scopus Q4</span><span class="badge bq4">ABDC-C</span></div>
-        <div class="pub-title">Darda, P., Gupta, O. J. &amp; Patra, S. K. (2025). From Click to Curb in Minutes: Unpacking the Q-Commerce Boom and Its Impact on Consumer Wellbeing in India. <span class="pub-journal">International Journal of Services &amp; Standards, 15</span>(1/2), 81–102.</div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq3">Scopus Q3</span><span class="badge bq4">ABDC-C</span><span class="badge bwos">Web of Science</span></div>
-        <div class="pub-title">Gupta, O. J., Srivastava, M. K., Darda, P., Yadav, S. &amp; Mishra, V. (2024). How Consumer Trust Affects the Adoption of e-Healthcare Products on Mobile Apps. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 19</span>(3), 351–376.</div>
-        <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-03-2023-0027" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-03-2023-0027</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq2">Scopus Q2</span><span class="badge bq2">ABDC-B</span></div>
-        <div class="pub-title">Darda, P., Gupta, O. J. &amp; Yadav, S. (2024). Metamorphosing Traditional Pedagogy: Examining the Transcendent Influence of Alexa in Rural India. <span class="pub-journal">International Journal of Educational Management, 38</span>(3), 605–621.</div>
-        <a class="pub-doi" href="https://doi.org/10.1108/IJEM-07-2023-0347" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJEM-07-2023-0347</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq4">ABDC-C</span></div>
-        <div class="pub-title">Gupta, O. J., Yadav, S., Srivastava, M. K., Darda, P. &amp; Mishra, V. (2024). Understanding the Intention to Use Metaverse in Healthcare: A Mixed Method Approach. <span class="pub-journal">International Journal of Healthcare Management, 17</span>(2), 318–329.</div>
-        <a class="pub-doi" href="https://doi.org/10.1080/20479700.2023.2183579" target="_blank" rel="noopener noreferrer">DOI: 10.1080/20479700.2023.2183579</a>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span></div>
-        <div class="pub-title">Gupta, O. J. &amp; Yadav, S. (2023). Determinants in Advancement of Teaching and Learning in Higher Education. <span class="pub-journal">International Journal of Management Education, 21</span>(2).</div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bwos">Web of Science</span></div>
-        <div class="pub-title">Srivastava, M. K. &amp; Gupta, O. J. (2021). Management Research in Private Institutions of India: Opportunities and Challenges. <span class="pub-journal">Journal of Contemporary Issues in Business and Government, 27</span>(3), 1081–1084.</div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
-        <div class="pub-title">Gupta, O. J., Singh, A. &amp; Rai, P. (2019). Asserting Factors of Consumer Purchase Intention towards Chinese Products on M-Commerce Platform. <span class="pub-journal">International Journal of Engineering and Advanced Technology, 9</span>(1), 6871–6879.</div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
-        <div class="pub-title">Rai, P. &amp; Gupta, O. J. (2019). Measuring the Mediating Effect of Utilitarian Motive in the Relationship of Product Quality, Product Price with Consumer Purchase Intention. <span class="pub-journal">International Journal of Recent Technology and Engineering, 8</span>(2S10), 809–816.</div>
-      </div>
-
-      <div class="pub-item">
-        <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2019). Consumer Animosity Towards Chinese Products: A Case of India. <span class="pub-journal">SUMEDHA-Journal of Management, 8</span>(1), 43–57.</div>
-      </div>
-      <div class="pub-item">
-        <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Influence of Quality &amp; Design on Purchase Intention: Empirical Study of Chinese Brand. <span class="pub-journal">SMS Journal of Entrepreneurship &amp; Innovation, 4</span>(1), 94–103.</div>
-      </div>
-      <div class="pub-item">
-        <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Impact of Relationship Management on Customer Loyalty of e-Wallet Users. <span class="pub-journal">SMS Journal of Entrepreneurship and Innovation, 3</span>(2), 42–50.</div>
-      </div>
-
-      <div class="sec-head" style="margin-top:2rem"><h2 style="font-size:1rem">Book Chapters &amp; Edited Book</h2><div class="sec-line"></div></div>
-      <div class="pub-item"><div class="pub-badges"><span class="badge" style="background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Kaur, M. &amp; Gaur, S. (2024). Clubhouse Unleashed: Harnessing Voice for Social Networking &amp; Business Growth. <span class="pub-journal">Wiley.</span> ISBN: 9781394234028.</div></div>
-      <div class="pub-item"><div class="pub-badges"><span class="badge" style="background:#e8f0fe;color:#1a3a7b;border:1px solid #b0c8f5">Wiley</span></div><div class="pub-title">Darda, P., Pandey, S., Gupta, O. J., Yadav, S. &amp; Malik, R. (2024). Metaverse: A New Avatar-Based Technology for Diverse Educational Experiences. <span class="pub-journal">Wiley.</span> ISBN: 978-1-394-19999-0.</div></div>
-      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">Taylor &amp; Francis</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Darda, P. &amp; Chaudhary, P. (2024). The Role of Big Data in Modern Markets. <span class="pub-journal">Apple Academic Press / Taylor &amp; Francis.</span> ISBN: 9781003538486.</div></div>
-      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">CRC / T&amp;F</span></div><div class="pub-title">Yadav, S., Gupta, O. J., Gupta, S. K. &amp; Babu, H. (2023). Blockchain Technology Based Fake News Detection. <span class="pub-journal">AI-based Metaheuristics for Information Security and Digital Media. CRC / Taylor &amp; Francis.</span></div></div>
-      <div class="pub-item"><div class="pub-badges"><span class="badge bsco">Scopus</span><span class="badge" style="background:#fce4ec;color:#880e4f;border:1px solid #f0a0b8">Taylor &amp; Francis</span></div><div class="pub-title">Darda, P., Gupta, O. J. &amp; Pendse, M. (2023). Factors Affecting Adoption of E-Learning System During Covid-19. <span class="pub-journal">Advances in Distance Learning in Times of Pandemic. Taylor &amp; Francis.</span></div></div>
-      <div class="pub-item"><div class="pub-title">Singh, A., Kumar, R. &amp; Gupta, O. J. (Eds.) (2019). <span class="pub-journal">Entrepreneurship Today: A Case Study Approach.</span> Manakin Press, New Delhi. ISBN: 978-9388342247.</div></div>
-    </section>
-
-    <!-- PATENTS -->
-    <section id="patents">
-      <div class="sec-head"><h2>Patents</h2><div class="sec-line"></div></div>
-      <div class="patent-card">
-        <div class="patent-icon">🛍</div>
-        <div><div class="patent-title">Retail Merchandising Aided by Shop Display Systems</div><div class="patent-num">Application No. 202211009293 A &nbsp;·&nbsp; Published: 25 Feb 2022</div></div>
-      </div>
-      <div class="patent-card">
-        <div class="patent-icon">🚚</div>
-        <div><div class="patent-title">Delivery Allocation System for Logistics and Method Thereof</div><div class="patent-num">Application No. 202221028248 A &nbsp;·&nbsp; Published: 01 Jul 2022</div></div>
-      </div>
-      <div class="patent-card">
-        <div class="patent-icon">🎓</div>
-        <div><div class="patent-title">Voluntary Teaching Based Online Learning System for Enhanced Education and Method Thereof</div><div class="patent-num">Application No. 202221028247 A &nbsp;·&nbsp; Published: 15 Jul 2022</div></div>
-      </div>
-    </section>
-
-    <!-- TEACHING -->
-    <section id="teaching">
-      <div class="sec-head"><h2>Teaching Experience</h2><div class="sec-line"></div></div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Assistant Professor – Marketing</span><span class="exp-period">Jan 2023 – Present</span></div>
-        <div class="exp-org">Jaipuria Institute of Management, Lucknow</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Marketing Analytics &nbsp;·&nbsp; B2B Marketing &nbsp;·&nbsp; Luxury Retail</div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Assistant Professor – School of Management (PG)</span><span class="exp-period">Jul 2021 – Jan 2023</span></div>
-        <div class="exp-org">Dr. Vishwanath Karad MIT World Peace University, Pune</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Marketing Research &nbsp;·&nbsp; International Marketing &nbsp;·&nbsp; Selling &amp; Negotiation &nbsp;·&nbsp; Marketing Analytics</div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Assistant Professor – College of Higher Education</span><span class="exp-period">Jul 2018 – Jun 2021</span></div>
-        <div class="exp-org">Pranveer Singh Institute of Technology (PSIT), Kanpur</div>
-        <div class="exp-courses">Marketing Management &nbsp;·&nbsp; Business Communication &nbsp;·&nbsp; Managerial Economics &nbsp;·&nbsp; Consumer Behaviour &nbsp;·&nbsp; Export Documentation</div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Assistant Professor – Faculty of Commerce &amp; Management</span><span class="exp-period">May 2015 – Jan 2016</span></div>
-        <div class="exp-org">Rama University</div>
-        <div class="exp-courses">Consumer Behaviour &nbsp;·&nbsp; Export Documentation &nbsp;·&nbsp; Business Communication</div>
-      </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">Industry Experience</h2><div class="sec-line"></div></div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Export Marketing Executive</span><span class="exp-period">Jan 2014 – Sep 2014</span></div>
-        <div class="exp-org">Ozone Overseas Pvt. Ltd.</div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-top"><span class="exp-role">Export Executive</span><span class="exp-period">Jul 2012 – Jul 2013</span></div>
-        <div class="exp-org">Maersk Line — A.P. Moller Maersk Group</div>
-      </div>
-    </section>
-
-    <!-- CONFERENCES -->
-    <section id="conferences">
-      <div class="sec-head"><h2>Talks &amp; Conferences</h2><div class="sec-line"></div></div>
-      <div class="conf-card">
-        <div class="conf-title">Retail Reimagined: Chatbots, Omni-Channel Strategies, and the Psychology of Purchase Intent</div>
-        <div class="conf-venue">5th Annual International Research Conference, IIM Lucknow &nbsp;·&nbsp; Feb 2026</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Adoption Patterns of Metaverse Platforms in Retail Environments</div>
-        <div class="conf-venue">National Conference, IMS Unison University, Dehradun &nbsp;·&nbsp; Mar 2024</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Factors Influencing Customer Experience in Bancassurance: A CFA Investigation</div>
-        <div class="conf-venue">2nd International Conference on Behavioural Finance, IIT Allahabad &nbsp;·&nbsp; Jun 2023</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Consumer Trust and Willingness to Purchase e-Healthcare Products on Mobile Apps <span class="conf-award">🏆 Best Paper</span></div>
-        <div class="conf-venue">ICRIEMSD-2022, O P Jindal University &nbsp;·&nbsp; Nov 2022</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Consumer Attitude and Purchase Intention: Online Health Insurance Products <span class="conf-award">🏆 Best Paper</span></div>
-        <div class="conf-venue">Sandip University, Nashik &nbsp;·&nbsp; Jul 2022</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Management Research in Private Institutions of India: Opportunities and Challenges</div>
-        <div class="conf-venue">Conclave on Redefining Management Research, ICSSR–New Delhi × IIM Trichy &nbsp;·&nbsp; Feb 2020</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Determinants of Consumers' Intention to Purchase Chinese Products on M-Commerce Platform using CFA</div>
-        <div class="conf-venue">IMRDC2018, IIM Bangalore &nbsp;·&nbsp; Jan 2018</div>
-      </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">Guest Lectures &amp; MDP Sessions</h2><div class="sec-line"></div></div>
-      <div class="conf-card">
-        <div class="conf-title">Mastering the Art of Scholarly Writing for High-Impact Publications</div>
-        <div class="conf-venue">International Conference on Business &amp; Economics, Integral Business School × Szechenyi Istvan University, Hungary &nbsp;·&nbsp; Oct 2025</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Customer Relationship Management — MDP Session, Annpurna Finance Pvt. Ltd.</div>
-        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jul 2026</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Time Management — MDP Session (BPCL LPG Division)</div>
-        <div class="conf-venue">Jaipuria Institute of Management, Lucknow &nbsp;·&nbsp; Jan 2025</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Customer Education and Awareness — MDP Sessions (BPCL &amp; IOCL)</div>
-        <div class="conf-venue">Lucknow · Surat · Vadodara &nbsp;·&nbsp; Dec 2023 &amp; Dec 2024</div>
-      </div>
-      <div class="sec-head" style="margin-top:1.75rem"><h2 style="font-size:1rem">International Activities</h2><div class="sec-line"></div></div>
-      <div class="conf-card">
-        <div class="conf-title">AIDEDU ERASMUS+ EU Project — Accessible &amp; Inclusive Digitized Education</div>
-        <div class="conf-venue">Member from JIM, Lucknow &nbsp;·&nbsp; Nov 2023 – Ongoing &nbsp;·&nbsp; Visited Nepal (Kathmandu University) &amp; Spain (University of Alicante)</div>
-      </div>
-      <div class="conf-card">
-        <div class="conf-title">Indian Youth Delegation to China — Youth Exchange Programme</div>
-        <div class="conf-venue">Ministry of Youth Affairs &amp; Sports, GoI × People's Republic of China &nbsp;·&nbsp; Jun 2017</div>
-      </div>
-    </section>
-
-    <!-- CONSULTING -->
-    <section id="consulting">
-      <div class="sec-head"><h2>Consulting Services</h2><div class="sec-line"></div></div>
-      <p class="about-text" style="margin-bottom:1.4rem">I help organisations make sense of customer behaviour and build stronger marketing, research, and AI-enabled teaching capabilities &mdash; across consumer markets, healthcare, and management education.</p>
-
-      <div class="offer-group-label c-teal">Research-as-a-Service</div>
-      <div class="offer-grid">
-        <div class="offer-card c-teal">
-          <div class="offer-icon">🛍️</div>
-          <div class="offer-title">Consumer Behaviour Research</div>
-          <div class="offer-desc">Understand what drives purchase decisions, brand perception, and preference in your target market.</div>
-        </div>
-        <div class="offer-card c-teal">
-          <div class="offer-icon">🏥</div>
-          <div class="offer-title">Healthcare Marketing Strategy</div>
-          <div class="offer-desc">Measure service quality and patient trust, and identify what's holding back adoption of your digital health or health-tech product.</div>
-        </div>
-      </div>
-
-      <div class="offer-group-label c-amber">Corporate Training</div>
-      <div class="offer-grid">
-        <div class="offer-card c-amber">
-          <div class="offer-icon">🤖</div>
-          <div class="offer-title">AI in Teaching &amp; Research</div>
-          <div class="offer-desc">Training faculty and researchers to use AI tools effectively in classrooms and studies.</div>
-        </div>
-      </div>
-
-      <div class="offer-group-label c-indigo">Methodology-as-a-Service</div>
-      <div class="offer-grid">
-        <div class="offer-card c-indigo">
-          <div class="offer-icon">📊</div>
-          <div class="offer-title">PLS-SEM / R-Studio</div>
-          <div class="offer-desc">Statistical modelling and scale development support for your research, using SPSS, AMOS, and R-Studio.</div>
-        </div>
-        <div class="offer-card c-indigo">
-          <div class="offer-icon">✍️</div>
-          <div class="offer-title">Academic Writing Coaching</div>
-          <div class="offer-desc">Coaching to strengthen your paper's chances at high-impact journals.</div>
-        </div>
-      </div>
-
-      <div class="offer-group-label c-rose">Management Education</div>
-      <div class="offer-grid">
-        <div class="offer-card c-rose">
-          <div class="offer-icon">🎓</div>
-          <div class="offer-title">Curriculum &amp; Pedagogy Design</div>
-          <div class="offer-desc">Redesign your programme's curriculum and teaching approach for better outcomes.</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="sec-head"><h2>Contact</h2><div class="sec-line"></div></div>
-
-      <div style="background:var(--white);border:1px solid var(--border);border-radius:10px;padding:1.25rem 1.5rem;margin-bottom:1.25rem;box-shadow:var(--shadow);text-align:center">
-        <div style="font-family:sans-serif;font-size:1.05rem;font-weight:600;margin-bottom:.35rem">Interested in Consulting or Corporate Training?</div>
-        <div style="font-family:sans-serif;font-size:.85rem;color:var(--muted);margin-bottom:.9rem">See full offerings under the <a href="#consulting">Consulting</a> tab above.</div>
-        <a class="profile-btn" style="display:inline-block;padding:.6rem 1.4rem;font-size:.9rem" href="mailto:omjee.soe@hotmail.com?subject=Consulting%20Inquiry&body=Name%3A%20%0D%0AOrganization%3A%20%0D%0AService%20Interested%20In%3A%20%0D%0ABudget%20Range%3A%20%0D%0AMessage%3A%20%0D%0A">📩 Book a Consultation</a>
-      </div>
-
-      <div class="contact-grid">
-        <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Primary</div>
-          <div class="contact-val"><a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Zoho</div>
-          <div class="contact-val"><a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📧</div>
-          <div class="contact-lbl">Official</div>
-          <div class="contact-val"><a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a></div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📱</div>
-          <div class="contact-lbl">Mobile</div>
-          <div class="contact-val">+91-971 322 9886</div>
-        </div>
-        <div class="contact-card">
-          <div class="contact-icon">📍</div>
-          <div class="contact-lbl">Location</div>
-          <div class="contact-val"><a href="https://www.jaipuria.ac.in/lucknow/" target="_blank" rel="noopener noreferrer">Jaipuria Institute of Management, Lucknow, India</a></div>
-          <div class="contact-val" style="margin-top:.35rem;font-size:.85em">📌 DIGIPIN: <a href="https://www.google.com/maps?q=26.849771,81.011984" target="_blank" rel="noopener noreferrer" title="Open this DIGIPIN location on Google Maps">378-KPJ-4853</a></div>
-        </div>
-      </div>
-      <div class="profile-buttons">
-        <a class="profile-btn" href="https://www.linkedin.com/in/dr-om-jee-gupta-8169b152/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="profile-btn" href="https://www.jaipuria.ac.in/faculty/om-jee-gupta/" target="_blank" rel="noopener noreferrer">Faculty Page</a>
-        <a class="profile-btn" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">ResearchGate</a>
-        <a class="profile-btn" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
-        <a class="profile-btn" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">Scopus</a>
-        <a class="profile-btn" href="https://www.linkedin.com/company/108381125/admin/dashboard/" target="_blank" rel="noopener noreferrer">CLTA</a>
-        <a class="profile-btn" href="https://www.youtube.com/@omjeegupta7" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
-      </div>
-    </section>
-
-  </main>
-</div>
-
-<footer>
-  &copy; 2026 Om Jee Gupta &nbsp;·&nbsp; Assistant Professor of Marketing, Jaipuria Institute of Management, Lucknow<br>
-  <a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a> &nbsp;·&nbsp; <a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a> &nbsp;·&nbsp; <a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a> &nbsp;·&nbsp; Last updated: December 2026
-</footer>
-
-<script>
-  const secs = document.querySelectorAll('section[id]');
-  const links = document.querySelectorAll('.nav-links a');
-  window.addEventListener('scroll',()=>{
-    let cur='';
-    secs.forEach(s=>{if(window.scrollY>=s.offsetTop-80)cur=s.id});
-    links.forEach(a=>{
-      a.style.background=a.getAttribute('href')==='#'+cur?'rgba(255,255,255,.18)':'';
-      a.style.color=a.getAttribute('href')==='#'+cur?'#fff':'';
-    });
-  });
-
-  const flipObserver = new IntersectionObserver((entries)=>{
-    entries.forEach(entry=>{
-      if(entry.isIntersecting){
-        entry.target.classList.add('in-view');
-      }
-    });
-  },{threshold:0.01, rootMargin:'0px 0px -20px 0px'});
-  secs.forEach(s=>flipObserver.observe(s));
-
-  setTimeout(()=>{ secs.forEach(s=>s.classList.add('in-view')); }, 4000);
-</script>
-</body>
-</html>
+        <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">🎓 Google Scholar</a>
+        <a class="hero-link" href="
