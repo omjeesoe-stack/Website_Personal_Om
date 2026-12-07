@@ -3,17 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dr. Om Jee Gupta, Professor of Marketing at Jaipuria Institute of Management, Lucknow. Research in consumer behaviour, healthcare marketing, dark patterns, and experiential management education.">
-<meta name="author" content="Om Jee Gupta">
-<meta name="theme-color" content="#6E121E">
+<meta name="description" content="Dr. Om Jee Gupta, Assistant Professor of Marketing at Jaipuria Institute of Management, Lucknow. Research in consumer behaviour, healthcare marketing, dark patterns, and experiential management education.">
+<meta name="author" content="Dr. Om Jee Gupta">
+<meta name="theme-color" content="#5E0F19">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Dr. Om Jee Gupta | Marketing Scholar & Educator">
-<meta property="og:description" content="Research, experiential pedagogy, executive training (MDP), and consulting in consumer behaviour, healthcare marketing, and management education.">
+<meta property="og:description" content="Research, experiential pedagogy, interactive simulations, executive MDPs, and consulting in consumer behaviour and healthcare marketing.">
 <meta property="og:image" content="https://omjeesoe-stack.github.io/Website_Personal_Om/Om_Photo.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236E121E'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='%23FAF7F2' font-family='Georgia,serif'%3EOG%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%235E0F19'/%3E%3Ctext x='50' y='67' font-size='50' text-anchor='middle' fill='%23FAF7F2' font-family='Georgia,serif'%3EOG%3C/text%3E%3C/svg%3E">
 <title>Dr. Om Jee Gupta | Marketing Scholar &amp; Educator</title>
 
-<!-- Editorial Google Fonts for Warm Scholarly Aesthetic -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -61,9 +60,9 @@ nav {
   position: sticky;
   top: 0;
   z-index: 200;
-  background: rgba(94, 15, 25, 0.96);
+  background: rgba(94, 15, 25, 0.97);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 .nav-wrap {
   max-width: 1140px;
@@ -71,8 +70,9 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 1.5rem;
-  height: 60px;
+  padding: 0 1.25rem;
+  min-height: 58px;
+  gap: 1rem;
 }
 .nav-brand {
   display: flex;
@@ -80,20 +80,21 @@ nav {
   gap: 10px;
   color: #FFFDF9;
   font-family: var(--font-serif);
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 500;
-  letter-spacing: 0.2px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .nav-monogram {
   width: 30px;
   height: 30px;
   border-radius: 7px;
-  background: rgba(255, 253, 249, 0.14);
-  border: 1px solid rgba(255, 253, 249, 0.28);
+  background: rgba(255, 253, 249, 0.15);
+  border: 1px solid rgba(255, 253, 249, 0.3);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-family: var(--font-sans);
   font-weight: 700;
   color: #FFFDF9;
@@ -102,17 +103,23 @@ nav {
   display: flex;
   align-items: center;
   gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 6px 0;
 }
+.nav-links::-webkit-scrollbar { display: none; }
 .nav-links a {
-  color: rgba(255, 253, 249, 0.82);
+  color: rgba(255, 253, 249, 0.85);
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.79rem;
   font-weight: 500;
-  padding: 6px 12px;
+  padding: 6px 11px;
   border-radius: 6px;
+  white-space: nowrap;
+  cursor: pointer;
 }
 .nav-links a:hover, .nav-links a.active {
-  background: rgba(255, 253, 249, 0.16);
+  background: rgba(255, 253, 249, 0.18);
   color: #FFFDF9;
 }
 
@@ -120,7 +127,7 @@ nav {
 .hero {
   background: radial-gradient(circle at 85% 20%, #9E2434 0%, var(--crimson) 45%, var(--crimson-dark) 100%);
   color: #FFFDF9;
-  padding: 4.25rem 1.5rem 3.75rem;
+  padding: 4rem 1.5rem 3.5rem;
   position: relative;
   overflow: hidden;
 }
@@ -159,7 +166,7 @@ nav {
   width: 168px;
   height: 168px;
   border-radius: 50%;
-  border: 4px solid rgba(255, 253, 249, 0.85);
+  border: 4px solid rgba(255, 253, 249, 0.88);
   overflow: hidden;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
   background: var(--crimson-dark);
@@ -180,11 +187,11 @@ nav {
   text-transform: uppercase;
   letter-spacing: 1.2px;
   color: #F7DFB9;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.5rem;
 }
 .hero-text h1 {
   font-family: var(--font-serif);
-  font-size: 2.65rem;
+  font-size: 2.6rem;
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: -0.3px;
@@ -194,14 +201,14 @@ nav {
   font-family: var(--font-sans);
   font-size: 1.02rem;
   font-weight: 500;
-  color: rgba(255, 253, 249, 0.94);
+  color: rgba(255, 253, 249, 0.95);
   margin-bottom: 0.2rem;
 }
 .hero-inst {
   font-family: var(--font-sans);
   font-size: 0.88rem;
-  color: rgba(255, 253, 249, 0.78);
-  margin-bottom: 1.2rem;
+  color: rgba(255, 253, 249, 0.8);
+  margin-bottom: 1.15rem;
 }
 .hero-tags {
   display: flex;
@@ -229,18 +236,28 @@ nav {
   border: 1px solid rgba(255, 253, 249, 0.28);
   color: #FFFDF9;
   font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 500;
-  padding: 7px 14px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  padding: 8px 15px;
   border-radius: 8px;
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  cursor: pointer;
 }
 .hero-link:hover {
   background: #FFFDF9;
   color: var(--crimson-dark);
   transform: translateY(-1px);
+}
+.hero-link.cv-primary {
+  background: #F7DFB9;
+  color: var(--crimson-dark);
+  border-color: #F7DFB9;
+}
+.hero-link.cv-primary:hover {
+  background: #FFFDF9;
+  color: var(--crimson-dark);
 }
 
 /* ── IMPACT BAR ── */
@@ -257,7 +274,7 @@ nav {
 }
 .stat {
   text-align: center;
-  padding: 1.25rem 0.75rem;
+  padding: 1.2rem 0.75rem;
   border-right: 1px solid var(--border);
   transition: background 0.2s;
 }
@@ -272,7 +289,7 @@ nav {
 }
 .stat-l {
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   font-weight: 600;
   color: var(--muted);
   text-transform: uppercase;
@@ -297,7 +314,7 @@ nav {
   flex-direction: column;
   gap: 1.25rem;
   position: sticky;
-  top: 78px;
+  top: 76px;
 }
 .scard {
   background: var(--bg-card);
@@ -316,9 +333,6 @@ nav {
   letter-spacing: 1px;
   text-transform: uppercase;
   padding: 0.7rem 1.1rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
 }
 .scard-body { padding: 1rem 1.1rem; }
 .contact-row {
@@ -329,7 +343,7 @@ nav {
   font-family: var(--font-sans);
   font-size: 0.8rem;
   color: var(--ink-soft);
-  padding: 5px 0;
+  padding: 6px 0;
   border-bottom: 1px dashed var(--border);
 }
 .contact-row:last-child { border-bottom: none; }
@@ -342,7 +356,7 @@ nav {
   font-family: var(--font-sans);
   font-size: 0.68rem;
   font-weight: 600;
-  padding: 2px 7px;
+  padding: 3px 8px;
   border-radius: 4px;
   cursor: pointer;
   flex-shrink: 0;
@@ -364,18 +378,6 @@ nav {
 .profile-list a:hover { color: var(--crimson); padding-left: 4px; }
 .profile-list a span.arrow { color: var(--gold); font-weight: bold; }
 
-.itag {
-  display: inline-block;
-  background: var(--crimson-tint);
-  color: var(--crimson-dark);
-  font-family: var(--font-sans);
-  font-size: 0.74rem;
-  font-weight: 500;
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin: 3px 2px;
-  border: 1px solid rgba(130, 23, 37, 0.16);
-}
 .method-pill {
   display: inline-block;
   background: var(--bg-subtle);
@@ -412,7 +414,7 @@ nav {
 main { min-width: 0; }
 section {
   margin-bottom: 3.5rem;
-  scroll-margin-top: 82px;
+  scroll-margin-top: 80px;
 }
 .sec-head {
   display: flex;
@@ -436,7 +438,7 @@ section {
   margin-left: auto;
 }
 
-/* ── ABOUT & THOUGHT LEADERSHIP ── */
+/* ── ABOUT & SPOTLIGHT CARDS ── */
 .about-lead {
   font-size: 1.12rem;
   line-height: 1.85;
@@ -494,8 +496,11 @@ section {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1.15rem;
+  padding: 1.2rem;
   box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   transition: transform 0.2s, box-shadow 0.2s;
 }
 .spotlight-card:hover {
@@ -513,7 +518,7 @@ section {
 }
 .spotlight-title {
   font-family: var(--font-serif);
-  font-size: 1.02rem;
+  font-size: 1.05rem;
   font-weight: 600;
   color: var(--ink);
   line-height: 1.35;
@@ -524,63 +529,92 @@ section {
   font-size: 0.79rem;
   color: var(--muted);
   line-height: 1.55;
+  margin-bottom: 0.85rem;
 }
-
-/* ── EDUCATION ── */
-.edu-grid { display: flex; flex-direction: column; gap: 0.9rem; }
-.edu-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 1.1rem 1.3rem;
-  display: grid;
-  grid-template-columns: 72px 1fr;
-  gap: 1rem;
-  align-items: start;
-  box-shadow: var(--shadow-sm);
-}
-.edu-year {
+.spotlight-cta {
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 700;
-  color: var(--crimson-dark);
-  background: var(--crimson-tint);
-  border: 1px solid rgba(130, 23, 37, 0.2);
-  padding: 4px 8px;
-  border-radius: 6px;
-  text-align: center;
-}
-.edu-deg {
-  font-family: var(--font-serif);
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--ink);
-  margin-bottom: 0.15rem;
-}
-.edu-inst {
-  font-family: var(--font-sans);
-  font-size: 0.84rem;
-  font-weight: 500;
   color: var(--crimson);
-  margin-bottom: 0.2rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
-.edu-note {
+.spotlight-cta:hover { color: var(--crimson-dark); text-decoration: underline; }
+
+/* ── INTERACTIVE LABS SHOWCASE ── */
+.labs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.lab-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.lab-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.lab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.lab-badge {
   font-family: var(--font-sans);
-  font-size: 0.8rem;
-  color: var(--muted);
-  font-style: italic;
-}
-.iima-pill {
-  display: inline-block;
-  background: var(--gold);
-  color: #fff;
   font-size: 0.68rem;
-  font-family: var(--font-sans);
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: var(--gold-tint);
+  color: #8A5314;
+  border: 1px solid #E5C896;
   padding: 2px 8px;
   border-radius: 4px;
-  margin-left: 6px;
-  vertical-align: middle;
+}
+.lab-title {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.35rem;
+}
+.lab-desc {
+  font-family: var(--font-sans);
+  font-size: 0.81rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.lab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--crimson-tint);
+  color: var(--crimson-dark);
+  border: 1px solid rgba(130, 23, 37, 0.22);
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 7px 14px;
+  border-radius: 7px;
+  align-self: flex-start;
+  cursor: pointer;
+}
+.lab-btn:hover {
+  background: var(--crimson);
+  color: #FFFDF9;
 }
 
 /* ── PUBLICATIONS & INTERACTIVE FILTERING ── */
@@ -596,7 +630,7 @@ section {
   width: 100%;
   font-family: var(--font-sans);
   font-size: 0.85rem;
-  padding: 0.6rem 0.9rem;
+  padding: 0.65rem 0.9rem;
   border: 1px solid var(--border-strong);
   border-radius: 8px;
   background: var(--bg-warm);
@@ -610,7 +644,7 @@ section {
   font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 600;
-  padding: 5px 13px;
+  padding: 6px 13px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--bg-warm);
@@ -638,7 +672,6 @@ section {
   padding: 1.15rem 1.3rem;
   margin-bottom: 0.85rem;
   box-shadow: var(--shadow-sm);
-  transition: box-shadow 0.2s, transform 0.2s;
 }
 .pub-item:hover { box-shadow: var(--shadow-md); }
 .pub-item.hidden { display: none; }
@@ -649,7 +682,6 @@ section {
   font-weight: 700;
   padding: 2px 8px;
   border-radius: 4px;
-  letter-spacing: 0.2px;
 }
 .bq1 { background: #FBE9EB; color: #7A1522; border: 1px solid #EABEC4; }
 .bq2 { background: #FDF3E3; color: #8A5314; border: 1px solid #EBD1A5; }
@@ -662,7 +694,7 @@ section {
   font-size: 0.98rem;
   line-height: 1.65;
   color: var(--ink);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.55rem;
 }
 .pub-journal { font-style: italic; color: var(--crimson-dark); font-weight: 500; }
 .pub-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
@@ -676,7 +708,7 @@ section {
   color: var(--crimson);
   background: var(--crimson-tint);
   border: 1px solid rgba(130, 23, 37, 0.18);
-  padding: 3px 10px;
+  padding: 4px 11px;
   border-radius: 5px;
   cursor: pointer;
 }
@@ -776,6 +808,45 @@ section {
 .patent-title { font-family: var(--font-serif); font-weight: 600; font-size: 0.98rem; color: var(--ink); margin-bottom: 0.2rem; }
 .patent-num { font-family: var(--font-sans); font-size: 0.78rem; color: var(--muted); }
 
+/* ── EDUCATION ── */
+.edu-grid { display: flex; flex-direction: column; gap: 0.9rem; }
+.edu-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.3rem;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 1rem;
+  align-items: start;
+  box-shadow: var(--shadow-sm);
+}
+.edu-year {
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--crimson-dark);
+  background: var(--crimson-tint);
+  border: 1px solid rgba(130, 23, 37, 0.2);
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+.edu-deg { font-family: var(--font-serif); font-weight: 600; font-size: 1.05rem; color: var(--ink); margin-bottom: 0.15rem; }
+.edu-inst { font-family: var(--font-sans); font-size: 0.84rem; font-weight: 500; color: var(--crimson); margin-bottom: 0.2rem; }
+.edu-note { font-family: var(--font-sans); font-size: 0.8rem; color: var(--muted); font-style: italic; }
+.iima-pill {
+  display: inline-block;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.68rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-left: 6px;
+}
+
 /* ── CONSULTING ── */
 .offer-group-label {
   font-family: var(--font-sans);
@@ -786,7 +857,6 @@ section {
   font-weight: 700;
   margin: 1.5rem 0 0.75rem;
 }
-.offer-group-label:first-of-type { margin-top: 0.5rem; }
 .offer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 1rem; }
 .offer-card {
   background: var(--bg-card);
@@ -795,9 +865,7 @@ section {
   border-radius: var(--radius);
   padding: 1.2rem 1.3rem;
   box-shadow: var(--shadow-sm);
-  transition: transform 0.2s, box-shadow 0.2s;
 }
-.offer-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .offer-icon { font-size: 1.4rem; margin-bottom: 0.5rem; }
 .offer-title { font-family: var(--font-serif); font-weight: 600; font-size: 1.02rem; color: var(--ink); margin-bottom: 0.35rem; }
 .offer-desc { font-family: var(--font-sans); font-size: 0.81rem; color: var(--muted); line-height: 1.6; }
@@ -823,6 +891,7 @@ section {
   font-size: 0.86rem;
   padding: 0.75rem 1.6rem;
   border-radius: 8px;
+  cursor: pointer;
 }
 .cta-btn:hover { background: var(--gold-tint); color: var(--crimson-dark); transform: translateY(-1px); }
 
@@ -861,7 +930,7 @@ section {
 }
 .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem; }
 .modal-head h4 { font-family: var(--font-serif); font-size: 1.2rem; color: var(--crimson-dark); }
-.modal-close { background: none; border: none; font-size: 1.4rem; cursor: pointer; color: var(--muted); }
+.modal-close { background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--muted); }
 .cite-box {
   background: var(--bg-warm);
   border: 1px solid var(--border);
@@ -888,16 +957,17 @@ footer a { color: #F7DFB9; }
 @media (max-width: 860px) {
   .page { grid-template-columns: 1fr; gap: 2rem; }
   .sidebar { position: static; }
-  .spotlight-grid { grid-template-columns: 1fr; }
+  .spotlight-grid, .labs-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
+  .nav-wrap { flex-direction: column; align-items: flex-start; padding: 0.5rem 1rem; }
+  .nav-links { width: 100%; }
   .stats-wrap { grid-template-columns: repeat(3, 1fr); }
   .hero-wrap { grid-template-columns: 1fr; text-align: center; justify-items: center; gap: 1.5rem; }
   .hero-photo-frame, .hero-photo { width: 124px; height: 124px; }
   .hero-text h1 { font-size: 2.05rem; }
   .hero-links, .hero-tags { justify-content: center; }
   .offer-grid, .contact-grid { grid-template-columns: 1fr; }
-  .nav-links { display: none; }
 }
 </style>
 </head>
@@ -906,12 +976,13 @@ footer a { color: #F7DFB9; }
 <!-- NAVBAR -->
 <nav>
   <div class="nav-wrap">
-    <a href="#" class="nav-brand">
+    <a href="#top" class="nav-brand">
       <span class="nav-monogram">OG</span>
       <span>Dr. Om Jee Gupta</span>
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="navLinks">
       <a href="#about">About</a>
+      <a href="#labs">Teaching Labs</a>
       <a href="#publications">Research</a>
       <a href="#teaching">Teaching</a>
       <a href="#conferences">Talks &amp; MDP</a>
@@ -924,7 +995,7 @@ footer a { color: #F7DFB9; }
 </nav>
 
 <!-- HERO -->
-<header class="hero">
+<header class="hero" id="top">
   <div class="hero-wrap">
     <div class="hero-photo-frame">
       <div class="hero-photo">
@@ -943,6 +1014,7 @@ footer a { color: #F7DFB9; }
         <span class="hero-tag">SEM · CFA · PLS-SEM</span>
       </div>
       <div class="hero-links">
+        <a class="hero-link cv-primary" href="Om_Jee_Gupta_CV.pdf" target="_blank" rel="noopener noreferrer">📥 Download CV</a>
         <a class="hero-link" href="https://scholar.google.com/citations?user=wVKD69gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">🎓 Google Scholar</a>
         <a class="hero-link" href="https://www.scopus.com/authid/detail.uri?authorId=57211579936" target="_blank" rel="noopener noreferrer">📄 Scopus</a>
         <a class="hero-link" href="https://www.researchgate.net/profile/Om-Gupta-7" target="_blank" rel="noopener noreferrer">🔬 ResearchGate</a>
@@ -976,15 +1048,15 @@ footer a { color: #F7DFB9; }
       <div class="scard-body">
         <div class="contact-row">
           <a href="mailto:omjee.gupta@jaipuria.ac.in">omjee.gupta@jaipuria.ac.in</a>
-          <button class="copy-btn" onclick="copyText('omjee.gupta@jaipuria.ac.in', this)">Copy</button>
+          <button type="button" class="copy-btn" data-copy="omjee.gupta@jaipuria.ac.in">Copy</button>
         </div>
         <div class="contact-row">
           <a href="mailto:omjee.soe@hotmail.com">omjee.soe@hotmail.com</a>
-          <button class="copy-btn" onclick="copyText('omjee.soe@hotmail.com', this)">Copy</button>
+          <button type="button" class="copy-btn" data-copy="omjee.soe@hotmail.com">Copy</button>
         </div>
         <div class="contact-row">
           <a href="mailto:om.bhu@zohomail.in">om.bhu@zohomail.in</a>
-          <button class="copy-btn" onclick="copyText('om.bhu@zohomail.in', this)">Copy</button>
+          <button type="button" class="copy-btn" data-copy="om.bhu@zohomail.in">Copy</button>
         </div>
         <div class="contact-row">
           <span>📱 +91-971 322 9886</span>
@@ -1065,19 +1137,87 @@ footer a { color: #F7DFB9; }
       <!-- THOUGHT LEADERSHIP HIGHLIGHTS -->
       <div class="spotlight-grid">
         <div class="spotlight-card">
-          <div class="spotlight-kicker">Featured Inquiry · 2026</div>
-          <div class="spotlight-title">Dark Patterns &amp; Social Media Manipulation</div>
-          <div class="spotlight-desc">Examining deceptive UI nudges and psychological manipulation in social feeds (<em>Asian Journal of Business Ethics</em>).</div>
+          <div>
+            <div class="spotlight-kicker">Featured Inquiry · 2026</div>
+            <div class="spotlight-title">Dark Patterns &amp; Social Media Manipulation</div>
+            <div class="spotlight-desc">Examining deceptive UI nudges and psychological manipulation in social feeds (<em>Asian Journal of Business Ethics</em>).</div>
+          </div>
+          <a href="#publications" class="spotlight-cta">Explore Paper →</a>
         </div>
         <div class="spotlight-card">
-          <div class="spotlight-kicker">Healthcare &amp; AI · 2024–26</div>
-          <div class="spotlight-title">Trust in Digital &amp; AI Healthcare</div>
-          <div class="spotlight-desc">Investigating e-health app adoption, hospital SERVQUAL image, and Shingo AI operational excellence.</div>
+          <div>
+            <div class="spotlight-kicker">Healthcare &amp; AI · 2024–26</div>
+            <div class="spotlight-title">Trust in Digital &amp; AI Healthcare</div>
+            <div class="spotlight-desc">Investigating e-health app adoption, hospital SERVQUAL image, and Shingo AI operational excellence.</div>
+          </div>
+          <a href="#publications" class="spotlight-cta">View Healthcare Studies →</a>
         </div>
         <div class="spotlight-card">
-          <div class="spotlight-kicker">Pedagogy &amp; CLTA</div>
-          <div class="spotlight-title">Experiential Classroom Labs</div>
-          <div class="spotlight-desc">Designing live simulations, R-Studio analytics workshops, and Gen-Z quality benchmarks for MBA classrooms.</div>
+          <div>
+            <div class="spotlight-kicker">Pedagogy &amp; CLTA</div>
+            <div class="spotlight-title">Experiential Classroom Labs</div>
+            <div class="spotlight-desc">Interactive MBA marketing simulations, live perceptual mapping apps, and R-Studio analytics labs.</div>
+          </div>
+          <a href="#labs" class="spotlight-cta">Try Live Simulations →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TEACHING LABS & SIMULATIONS -->
+    <section id="labs">
+      <div class="sec-head">
+        <h2>Experiential Classroom Labs &amp; Simulations</h2>
+        <span class="sec-sub">Interactive Pedagogy Tools</span>
+      </div>
+      <p class="about-text">I design and deploy interactive web applications and simulation games to turn abstract consumer behaviour and marketing strategy frameworks into live classroom experiments.</p>
+
+      <div class="labs-grid">
+        <div class="lab-card">
+          <div>
+            <div class="lab-header">
+              <span class="lab-badge">MBA Strategy Simulation</span>
+            </div>
+            <div class="lab-title">The CMO Dilemma — India Edition</div>
+            <div class="lab-desc">A high-stakes ₹50 Lakh virtual marketing budget simulation featuring Indian generational segments, market research procurement, P&amp;L shock events, and automated rubric grading.</div>
+          </div>
+          <!-- REPLACE href BELOW WITH YOUR LIVE VERCEL / GITHUB URL -->
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Launch Simulation ↗</a>
+        </div>
+
+        <div class="lab-card">
+          <div>
+            <div class="lab-header">
+              <span class="lab-badge">Live Classroom Analytics</span>
+            </div>
+            <div class="lab-title">Live Brand Perceptual Map</div>
+            <div class="lab-desc">Real-time student polling and scatter-plot positioning engine allowing 60+ students to map competing smartphone and retail brands across price–quality dimensions live in class.</div>
+          </div>
+          <!-- REPLACE href BELOW WITH YOUR LIVE VERCEL / GITHUB URL -->
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Open Perceptual Map ↗</a>
+        </div>
+
+        <div class="lab-card">
+          <div>
+            <div class="lab-header">
+              <span class="lab-badge">War Room Pedagogy</span>
+            </div>
+            <div class="lab-title">STRATOPS: The Marketing War Room</div>
+            <div class="lab-desc">Competitive STP and marketing mix decision lab built for PGDM cohorts, integrating live cohort leaderboards and comparative strategy diagnostics.</div>
+          </div>
+          <!-- REPLACE href BELOW WITH YOUR LIVE VERCEL / GITHUB URL -->
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Enter War Room ↗</a>
+        </div>
+
+        <div class="lab-card">
+          <div>
+            <div class="lab-header">
+              <span class="lab-badge">Scholarly Research Utility</span>
+            </div>
+            <div class="lab-title">JournalScope — Indexing &amp; Quartile Verifier</div>
+            <div class="lab-desc">Academic publication decision utility built for doctoral scholars and faculty to cross-check Scopus quartiles, ABDC rankings, and Web of Science indexing.</div>
+          </div>
+          <!-- REPLACE href BELOW WITH YOUR LIVE VERCEL / GITHUB URL -->
+          <a class="lab-btn" href="https://github.com/omjeesoe-stack" target="_blank" rel="noopener noreferrer">Launch JournalScope ↗</a>
         </div>
       </div>
     </section>
@@ -1090,14 +1230,14 @@ footer a { color: #F7DFB9; }
       </div>
 
       <div class="pub-controls">
-        <input type="text" id="pubSearch" class="pub-search" placeholder="Search by title, journal, co-author, or topic (e.g., healthcare, Gen Z, dark patterns, 2026)..." onkeyup="filterPubs()">
-        <div class="pub-filters">
-          <button class="filter-btn active" onclick="setFilter('all', this)">All Papers (19)</button>
-          <button class="filter-btn" onclick="setFilter('q1', this)">Scopus Q1</button>
-          <button class="filter-btn" onclick="setFilter('abdc', this)">ABDC-B</button>
-          <button class="filter-btn" onclick="setFilter('recent', this)">2025–2026</button>
-          <button class="filter-btn" onclick="setFilter('healthcare', this)">Healthcare</button>
-          <button class="filter-btn" onclick="setFilter('education', this)">Education &amp; Tech</button>
+        <input type="text" id="pubSearch" class="pub-search" placeholder="Search by title, journal, co-author, or topic (e.g., healthcare, Gen Z, dark patterns, 2026)...">
+        <div class="pub-filters" id="pubFilters">
+          <button type="button" class="filter-btn active" data-filter="all">All Papers (19)</button>
+          <button type="button" class="filter-btn" data-filter="q1">Scopus Q1</button>
+          <button type="button" class="filter-btn" data-filter="abdc">ABDC-B</button>
+          <button type="button" class="filter-btn" data-filter="recent">2025–2026</button>
+          <button type="button" class="filter-btn" data-filter="healthcare">Healthcare</button>
+          <button type="button" class="filter-btn" data-filter="education">Education &amp; Tech</button>
           <span class="pub-count-label" id="pubCount">Showing 19 articles</span>
         </div>
       </div>
@@ -1108,7 +1248,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Rai, P., Gupta, O. J., Darda, P. &amp; Sharma, K. (2026). Exploring Consumer Psychology and Purchase Intent for Newly Arrived Apparel in Retail Establishments: A Gender-Moderated Study. <span class="pub-journal">International Journal of Fashion Design, Technology and Education,</span> 1–15.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1080/17543266.2026.2758109" target="_blank" rel="noopener noreferrer">DOI: 10.1080/17543266.2026.2758109 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1117,7 +1257,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J., Patra, S. K., Parihar, S. S., Mishra, M. K., Jurayeva, S., Mirzakhmedov, M., Kanan, M. &amp; Al-Sartawi, A. M. A. M. (2026). Harnessing Influencing Power: Moderating Effect of Content Quality on Intention and Behaviour for Gen Z’s Green Cosmetic Purchases. <span class="pub-journal">International Journal of Operations and Quantitative Management, 32</span>(1), 305–323.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://submissions.ijoqm.org/index.php/ijoqm/article/view/670" target="_blank" rel="noopener noreferrer">Article Link ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1126,7 +1266,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Yadav, S., Gupta, O. J. &amp; Mishra, V. (2026). Operational Excellence in Healthcare through Artificial Intelligence: A Shingo Framework Perspective. <span class="pub-journal">Issues in Information Systems, 27</span>(1), 572–587.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.48009/1_iis_2026_139" target="_blank" rel="noopener noreferrer">DOI: 10.48009/1_iis_2026_139 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1135,7 +1275,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J. &amp; Bariar, S. (2026). Generation Z and Quality Standards in Management Education: Developing a Tri-Dimensional Scale for Excellence. <span class="pub-journal">International Journal of Educational Reform.</span></div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1177/10567879261472821" target="_blank" rel="noopener noreferrer">DOI: 10.1177/10567879261472821 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1144,7 +1284,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J. &amp; Choudhury, M. (2026). Unveiling the Role of Peer Influence in the Adoption of Eco-Friendly Smartphones. <span class="pub-journal">International Journal of Quality and Service Sciences.</span></div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1108/IJQSS-09-2025-0226" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJQSS-09-2025-0226 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1153,7 +1293,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Darda, P. &amp; Gupta, O. J. (2026). Shadows in the Feed: A Critical Examination of Dark Patterns and User Manipulation on Social Media. <span class="pub-journal">Asian Journal of Business Ethics,</span> 1–21.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1007/s13520-026-00254-2" target="_blank" rel="noopener noreferrer">DOI: 10.1007/s13520-026-00254-2 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1162,7 +1302,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J., Singh, K., Yadav, S., Darda, P. &amp; Parihar, S. S. (2025). Post-Pandemic Healthcare Choices: SERVQUAL Model and the Influence of Hospital Image. <span class="pub-journal">Journal of Health Organization and Management, 39</span>(7), 1380–1400.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1108/JHOM-01-2024-0002" target="_blank" rel="noopener noreferrer">DOI: 10.1108/JHOM-01-2024-0002 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1171,7 +1311,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Parihar, S. S., Rana, S., Gupta, O. J. &amp; Srivastava, V. (2025). What Helps in Enhancing Pharma Sales? Interplay Between Technology and Human Interaction. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 20</span>(2), 311–329.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-10-2024-0104" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-10-2024-0104 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1179,7 +1319,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-badges"><span class="badge bq4">Scopus Q4</span><span class="badge bq4">ABDC-C</span></div>
           <div class="pub-title">Darda, P., Gupta, O. J. &amp; Patra, S. K. (2025). From Click to Curb in Minutes: Unpacking the Q-Commerce Boom and Its Impact on Consumer Wellbeing in India. <span class="pub-journal">International Journal of Services &amp; Standards, 15</span>(1/2), 81–102.</div>
           <div class="pub-actions">
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1188,7 +1328,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J., Srivastava, M. K., Darda, P., Yadav, S. &amp; Mishra, V. (2024). How Consumer Trust Affects the Adoption of e-Healthcare Products on Mobile Apps. <span class="pub-journal">International Journal of Pharmaceutical and Healthcare Marketing, 19</span>(3), 351–376.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1108/IJPHM-03-2023-0027" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJPHM-03-2023-0027 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1197,7 +1337,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Darda, P., Gupta, O. J. &amp; Yadav, S. (2024). Metamorphosing Traditional Pedagogy: Examining the Transcendent Influence of Alexa in Rural India. <span class="pub-journal">International Journal of Educational Management, 38</span>(3), 605–621.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1108/IJEM-07-2023-0347" target="_blank" rel="noopener noreferrer">DOI: 10.1108/IJEM-07-2023-0347 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1206,7 +1346,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-title">Gupta, O. J., Yadav, S., Srivastava, M. K., Darda, P. &amp; Mishra, V. (2024). Understanding the Intention to Use Metaverse in Healthcare: A Mixed Method Approach. <span class="pub-journal">International Journal of Healthcare Management, 17</span>(2), 318–329.</div>
           <div class="pub-actions">
             <a class="pub-doi" href="https://doi.org/10.1080/20479700.2023.2183579" target="_blank" rel="noopener noreferrer">DOI: 10.1080/20479700.2023.2183579 ↗</a>
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1214,7 +1354,7 @@ footer a { color: #F7DFB9; }
           <div class="pub-badges"><span class="badge bq1">Scopus Q1</span><span class="badge bq2">ABDC-B</span></div>
           <div class="pub-title">Gupta, O. J. &amp; Yadav, S. (2023). Determinants in Advancement of Teaching and Learning in Higher Education. <span class="pub-journal">International Journal of Management Education, 21</span>(2).</div>
           <div class="pub-actions">
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
@@ -1222,35 +1362,35 @@ footer a { color: #F7DFB9; }
           <div class="pub-badges"><span class="badge bwos">Web of Science</span></div>
           <div class="pub-title">Srivastava, M. K. &amp; Gupta, O. J. (2021). Management Research in Private Institutions of India: Opportunities and Challenges. <span class="pub-journal">Journal of Contemporary Issues in Business and Government, 27</span>(3), 1081–1084.</div>
           <div class="pub-actions">
-            <button class="cite-btn" onclick="openCite(this)">Cite</button>
+            <button type="button" class="cite-btn">Cite</button>
           </div>
         </div>
 
         <div class="pub-item" data-tags="consumer">
           <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
           <div class="pub-title">Gupta, O. J., Singh, A. &amp; Rai, P. (2019). Asserting Factors of Consumer Purchase Intention towards Chinese Products on M-Commerce Platform. <span class="pub-journal">International Journal of Engineering and Advanced Technology, 9</span>(1), 6871–6879.</div>
-          <div class="pub-actions"><button class="cite-btn" onclick="openCite(this)">Cite</button></div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
         <div class="pub-item" data-tags="consumer">
           <div class="pub-badges"><span class="badge bsco">Scopus</span></div>
           <div class="pub-title">Rai, P. &amp; Gupta, O. J. (2019). Measuring the Mediating Effect of Utilitarian Motive in the Relationship of Product Quality, Product Price with Consumer Purchase Intention. <span class="pub-journal">International Journal of Recent Technology and Engineering, 8</span>(2S10), 809–816.</div>
-          <div class="pub-actions"><button class="cite-btn" onclick="openCite(this)">Cite</button></div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
         <div class="pub-item" data-tags="consumer">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2019). Consumer Animosity Towards Chinese Products: A Case of India. <span class="pub-journal">SUMEDHA-Journal of Management, 8</span>(1), 43–57.</div>
-          <div class="pub-actions"><button class="cite-btn" onclick="openCite(this)">Cite</button></div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
         <div class="pub-item" data-tags="consumer">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Influence of Quality &amp; Design on Purchase Intention: Empirical Study of Chinese Brand. <span class="pub-journal">SMS Journal of Entrepreneurship &amp; Innovation, 4</span>(1), 94–103.</div>
-          <div class="pub-actions"><button class="cite-btn" onclick="openCite(this)">Cite</button></div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
 
         <div class="pub-item" data-tags="consumer">
           <div class="pub-title">Gupta, O. J. &amp; Singh, A. (2017). Impact of Relationship Management on Customer Loyalty of e-Wallet Users. <span class="pub-journal">SMS Journal of Entrepreneurship and Innovation, 3</span>(2), 42–50.</div>
-          <div class="pub-actions"><button class="cite-btn" onclick="openCite(this)">Cite</button></div>
+          <div class="pub-actions"><button type="button" class="cite-btn">Cite</button></div>
         </div>
       </div>
 
@@ -1525,14 +1665,14 @@ footer a { color: #F7DFB9; }
 </div>
 
 <!-- CITATION MODAL -->
-<div class="modal-backdrop" id="citeModal" onclick="if(event.target===this)closeCite()">
+<div class="modal-backdrop" id="citeModal">
   <div class="modal-card">
     <div class="modal-head">
       <h4>Cite This Publication</h4>
-      <button class="modal-close" onclick="closeCite()">&times;</button>
+      <button type="button" class="modal-close" id="closeCiteBtn">&times;</button>
     </div>
     <div class="cite-box" id="citeText"></div>
-    <button class="cta-btn" style="background:var(--crimson);color:#fff;border:none;cursor:pointer;width:100%" onclick="copyCitation(this)">Copy Citation to Clipboard</button>
+    <button type="button" class="cta-btn" id="copyCiteBtn" style="background:var(--crimson);color:#fff;border:none;width:100%">Copy Citation to Clipboard</button>
   </div>
 </div>
 
@@ -1542,75 +1682,121 @@ footer a { color: #F7DFB9; }
 </footer>
 
 <script>
-  // Active Navigation Highlight
-  const secs = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-links a');
-  window.addEventListener('scroll', () => {
-    let cur = '';
-    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 110) cur = s.id; });
-    navLinks.forEach(a => {
-      a.classList.toggle('active', a.getAttribute('href') === '#' + cur);
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Smooth Scroll & Active Navigation Highlight
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('#navLinks a');
+
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const targetId = anchor.getAttribute('href');
+      if (targetId.length > 1) {
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.replaceState(null, '', targetId);
+        }
+      }
     });
   });
 
-  // Publication Search & Tag Filtering
-  let activeTag = 'all';
-  function setFilter(tag, btn) {
-    activeTag = tag;
-    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    filterPubs();
-  }
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 120) {
+        current = sec.id;
+      }
+    });
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+    });
+  });
 
-  function filterPubs() {
-    const query = document.getElementById('pubSearch').value.toLowerCase().trim();
-    const items = document.querySelectorAll('#pubList .pub-item');
-    let visible = 0;
-    items.forEach(item => {
+  // 2. Publication Search & Tag Filter
+  let activeFilter = 'all';
+  const searchInput = document.getElementById('pubSearch');
+  const filterBtns = document.querySelectorAll('#pubFilters .filter-btn');
+  const pubItems = document.querySelectorAll('#pubList .pub-item');
+  const pubCount = document.getElementById('pubCount');
+
+  function applyPubFilter() {
+    const query = (searchInput.value || '').toLowerCase().trim();
+    let visibleCount = 0;
+
+    pubItems.forEach(item => {
       const tags = item.getAttribute('data-tags') || '';
-      const text = item.innerText.toLowerCase();
-      const matchesTag = activeTag === 'all' || tags.includes(activeTag);
-      const matchesQuery = !query || text.includes(query);
-      if (matchesTag && matchesQuery) {
+      const text = item.textContent.toLowerCase();
+      const tagMatch = activeFilter === 'all' || tags.includes(activeFilter);
+      const queryMatch = !query || text.includes(query);
+
+      if (tagMatch && queryMatch) {
         item.classList.remove('hidden');
-        visible++;
+        visibleCount++;
       } else {
         item.classList.add('hidden');
       }
     });
-    document.getElementById('pubCount').textContent = `Showing ${visible} article${visible === 1 ? '' : 's'}`;
+
+    pubCount.textContent = `Showing ${visibleCount} article${visibleCount === 1 ? '' : 's'}`;
   }
 
-  // One-Click Copy Helper
-  function copyText(text, btn) {
-    navigator.clipboard.writeText(text).then(() => {
-      const orig = btn.textContent;
-      btn.textContent = 'Copied!';
-      setTimeout(() => btn.textContent = orig, 1600);
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.getAttribute('data-filter');
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      applyPubFilter();
     });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener('input', applyPubFilter);
   }
 
-  // Citation Modal
-  function openCite(btn) {
-    const pubItem = btn.closest('.pub-item');
-    const titleText = pubItem.querySelector('.pub-title').innerText.trim();
-    const doiEl = pubItem.querySelector('.pub-doi');
-    const doiText = doiEl ? `\n${doiEl.href}` : '';
-    document.getElementById('citeText').textContent = titleText + doiText;
-    document.getElementById('citeModal').classList.add('open');
-  }
-
-  function closeCite() {
-    document.getElementById('citeModal').classList.remove('open');
-  }
-
-  function copyCitation(btn) {
-    const text = document.getElementById('citeText').textContent;
-    navigator.clipboard.writeText(text).then(() => {
-      btn.textContent = '✓ Copied to Clipboard';
-      setTimeout(() => btn.textContent = 'Copy Citation to Clipboard', 1800);
+  // 3. Copy Email Buttons
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const textToCopy = btn.getAttribute('data-copy');
+      if (navigator.clipboard && textToCopy) {
+        navigator.clipboard.writeText(textToCopy).then(() => {
+          const original = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(() => { btn.textContent = original; }, 1600);
+        });
+      }
     });
-  }
+  });
+
+  // 4. Citation Modal
+  const citeModal = document.getElementById('citeModal');
+  const citeText = document.getElementById('citeText');
+  const closeCiteBtn = document.getElementById('closeCiteBtn');
+  const copyCiteBtn = document.getElementById('copyCiteBtn');
+
+  document.querySelectorAll('.cite-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.closest('.pub-item');
+      const title = card.querySelector('.pub-title').textContent.trim();
+      const doiLink = card.querySelector('.pub-doi');
+      const doiStr = doiLink ? `\n${doiLink.href}` : '';
+      citeText.textContent = title + doiStr;
+      citeModal.classList.add('open');
+    });
+  });
+
+  closeCiteBtn.addEventListener('click', () => citeModal.classList.remove('open'));
+  citeModal.addEventListener('click', (e) => {
+    if (e.target === citeModal) citeModal.classList.remove('open');
+  });
+
+  copyCiteBtn.addEventListener('click', () => {
+    navigator.clipboard.writeText(citeText.textContent).then(() => {
+      copyCiteBtn.textContent = '✓ Copied to Clipboard';
+      setTimeout(() => { copyCiteBtn.textContent = 'Copy Citation to Clipboard'; }, 1800);
+    });
+  });
+});
 </script>
 </body>
 </html>
